@@ -35,13 +35,20 @@ def save_variants(source, name):
         image = ImageOps.exif_transpose(original)
         image = image.convert('RGBA' if 'A' in image.getbands() else 'RGB')
         full = image.copy()
-        full.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
-        full.save(OUTPUT / f'{name}.webp', 'WEBP', quality=88, method=6)
+        portrait = name == 'my-photo'
+        full.thumbnail((768, 1152) if portrait else (1600, 1600), Image.Resampling.LANCZOS)
+        full.save(OUTPUT / f'{name}.webp', 'WEBP', quality=76 if portrait else 88, method=6)
         thumb = image.copy()
         thumb.thumbnail((360, 360), Image.Resampling.LANCZOS)
-        thumb.save(OUTPUT / f'{name}-thumb.webp', 'WEBP', quality=82, method=6)
-        return {'width': full.width, 'height': full.height,
-                'thumbnailWidth': thumb.width, 'thumbnailHeight': thumb.height}
+        thumb.save(OUTPUT / f'{name}-thumb.webp', 'WEBP', quality=76 if portrait else 82, method=6)
+        sizes = {'width': full.width, 'height': full.height,
+                 'thumbnailWidth': thumb.width, 'thumbnailHeight': thumb.height}
+        if portrait:
+            medium = image.copy()
+            medium.thumbnail((480, 720), Image.Resampling.LANCZOS)
+            medium.save(OUTPUT / f'{name}-medium.webp', 'WEBP', quality=76, method=6)
+            sizes['mediumWidth'] = medium.width
+        return sizes
 
 
 def main():
@@ -93,10 +100,13 @@ def main():
     for i, name in enumerate(sorted(used)):
         lines.extend([f"import full{i} from './optimized/{name}.webp';",
                       f"import thumb{i} from './optimized/{name}-thumb.webp';"])
+        if 'mediumWidth' in metadata[name]:
+            lines.append(f"import medium{i} from './optimized/{name}-medium.webp';")
     lines.append('export const imageVariants = {')
     for i, name in enumerate(sorted(used)):
         sizes = ', '.join(f'{key}: {value}' for key, value in metadata[name].items())
-        lines.append(f'  [full{i}]: {{ thumbnail: thumb{i}, {sizes} }},')
+        medium = f'medium: medium{i}, ' if 'mediumWidth' in metadata[name] else ''
+        lines.append(f'  [full{i}]: {{ thumbnail: thumb{i}, {medium}{sizes} }},')
     lines.append('};\n')
     (ROOT / 'src/assets/image-variants.js').write_text('\n'.join(lines))
 

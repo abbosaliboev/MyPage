@@ -65,6 +65,7 @@ import full31 from './optimized/mobicare-poster-ekc2026.webp';
 import thumb31 from './optimized/mobicare-poster-ekc2026-thumb.webp';
 import full32 from './optimized/my-photo.webp';
 import thumb32 from './optimized/my-photo-thumb.webp';
+import medium32 from './optimized/my-photo-medium.webp';
 import full33 from './optimized/plantopia.webp';
 import thumb33 from './optimized/plantopia-thumb.webp';
 import full34 from './optimized/prettyeyes.webp';
@@ -112,7 +113,7 @@ export const imageVariants = {
   [full29]: { thumbnail: thumb29, width: 500, height: 500, thumbnailWidth: 360, thumbnailHeight: 360 },
   [full30]: { thumbnail: thumb30, width: 200, height: 200, thumbnailWidth: 200, thumbnailHeight: 200 },
   [full31]: { thumbnail: thumb31, width: 1132, height: 1600, thumbnailWidth: 255, thumbnailHeight: 360 },
-  [full32]: { thumbnail: thumb32, width: 1069, height: 1600, thumbnailWidth: 240, thumbnailHeight: 360 },
+  [full32]: { thumbnail: thumb32, medium: medium32, width: 768, height: 1150, thumbnailWidth: 240, thumbnailHeight: 360, mediumWidth: 480 },
   [full33]: { thumbnail: thumb33, width: 672, height: 398, thumbnailWidth: 360, thumbnailHeight: 213 },
   [full34]: { thumbnail: thumb34, width: 820, height: 628, thumbnailWidth: 360, thumbnailHeight: 276 },
   [full35]: { thumbnail: thumb35, width: 500, height: 500, thumbnailWidth: 360, thumbnailHeight: 360 },

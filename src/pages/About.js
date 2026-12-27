@@ -11,7 +11,14 @@ const About = () => {
       <h2 className="mb-4">{t.about.title}</h2>
       <Row className="mb-5 align-items-center">
         <Col md={4}>
-          <PortfolioImage src={ProfileImg} alt="Abbos Aliboev" className="img-fluid rounded" sizes="(max-width: 767px) 100vw, 400px" loading="eager" />
+          <PortfolioImage
+            src={ProfileImg}
+            alt="Abbos Aliboev"
+            className="img-fluid rounded"
+            sizes="(min-width: 1400px) 416px, (min-width: 1200px) 356px, (min-width: 992px) 296px, (min-width: 768px) 216px, (min-width: 576px) 516px, calc(100vw - 24px)"
+            loading="eager"
+            fetchPriority="high"
+          />
         </Col>
         <Col md={8}>
           <p dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
