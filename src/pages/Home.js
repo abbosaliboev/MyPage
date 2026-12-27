@@ -1,43 +1,50 @@
 import { useState } from 'react';
+import PortfolioImage from '../components/PortfolioImage';
 import { Container, Row, Col, Modal } from 'react-bootstrap';
-import avatar from '../assets/avatar.png';
+import avatar from '../assets/optimized/avatar.webp';
 import cvEnglish from '../assets/CV_Abbos.pdf';
 import { useLanguage } from '../context/LanguageContext';
 import { tr, educationData, experienceData, globalProgramsText, activitiesData, certificatesText, honorsText } from '../i18n/data';
 
-import certHackathon from '../assets/Certi-Hakhaton.png';
-import certTopikCamp from '../assets/Certi-LevelUp.png';
-import certKLP from '../assets/Certi-Language.png';
-import certTopik from '../assets/Certi-Topik.png';
-import cert3D from '../assets/Certi_3d.png';
-import certAdvisor from '../assets/Certi_Advisor.png';
-import certAIFluency from '../assets/Certi_AI_Fluence.png';
-import certClaude from '../assets/Certi_Claude.png';
-import certEKCAttendance from '../assets/Certi-EKC2026_Atten.png';
-import certEKCPresentation from '../assets/Certi-EKC2026_Present.png';
-import certSeoulGlobalCenter from '../assets/Certi_Seoul_global_center.png';
-import certEKCVolunteer from '../assets/Certi-EKC2026-Volunteerpng.png';
-import awardScholarship from '../assets/award-LevelUp.png';
-import awardAIProject2 from '../assets/award-2024-2.png';
-import awardAIProject from '../assets/award-2024-1.png';
-import awardSPEDGold from '../assets/award-SPED.png';
-import awardICCASSilver from '../assets/ICCAS_Silver_award.png';
-import mobiCarePoster from '../assets/MobiCare_Poster_EKC2026.jpg';
+import certHackathon from '../assets/optimized/certi-hakhaton.webp';
+import certTopikCamp from '../assets/optimized/certi-levelup.webp';
+import certKLP from '../assets/optimized/certi-language.webp';
+import certTopik from '../assets/optimized/certi-topik.webp';
+import cert3D from '../assets/optimized/certi-3d.webp';
+import certAdvisor from '../assets/optimized/certi-advisor.webp';
+import certAIFluency from '../assets/optimized/certi-ai-fluence.webp';
+import certClaude from '../assets/optimized/certi-claude.webp';
+import certEKCAttendance from '../assets/optimized/certi-ekc2026-atten.webp';
+import certEKCPresentation from '../assets/optimized/certi-ekc2026-present.webp';
+import certSeoulGlobalCenter from '../assets/optimized/certi-seoul-global-center.webp';
+import certEKCVolunteer from '../assets/optimized/certi-ekc2026-volunteerpng.webp';
+import awardScholarship from '../assets/optimized/award-levelup.webp';
+import awardAIProject2 from '../assets/optimized/award-2024-2.webp';
+import awardAIProject from '../assets/optimized/award-2024-1.webp';
+import awardSPEDGold from '../assets/optimized/award-sped.webp';
+import awardICCASSilver from '../assets/optimized/iccas-silver-award.webp';
+import mobiCarePoster from '../assets/optimized/mobicare-poster-ekc2026.webp';
+
+import awardCapstone from '../assets/optimized/award-capstone-2026.webp';
+import awardCEDC from '../assets/optimized/award-cedc-2026-silver.webp';
+import certOasis from '../assets/optimized/certificate-oasis-6-2026.webp';
 
 // File refs in same order as certificatesText
 const certFiles = [certSeoulGlobalCenter, certEKCVolunteer, certEKCPresentation, certEKCAttendance, certClaude, certAIFluency, cert3D, certAdvisor, certHackathon, certTopik, certTopikCamp, certKLP];
 // File refs in same order as honorsText
-const honorFiles = [awardICCASSilver, null, awardSPEDGold, awardScholarship, awardAIProject2, awardAIProject];
+const honorFiles = [awardCEDC, certOasis, awardCapstone, awardICCASSilver, null, awardSPEDGold, awardScholarship, awardAIProject2, awardAIProject];
 // File refs in same order as globalProgramsText (null where there's no poster/photo)
-const globalProgramFiles = [mobiCarePoster, null];
+const globalProgramFiles = [null, mobiCarePoster, null];
 
 const DocModal = ({ show, onHide, src, alt = 'Document' }) => (
   <Modal show={show} onHide={onHide} centered size="lg">
     <Modal.Body className="text-center p-2">
       {src && (
-        <img
+        <PortfolioImage
           src={src}
           alt={alt}
+          sizes="(max-width: 991px) 80vw, 720px"
+          loading="eager"
           style={{ width: '80%', maxWidth: 900, height: 'auto', display: 'block', margin: '0 auto' }}
         />
       )}
@@ -49,12 +56,24 @@ const DocRow = ({ text, file, lang, onOpen }) => (
   <Row className="align-items-center mb-4">
     <Col md={2} xs={4} className="text-center">
       {file && (
-        <img
-          src={file}
-          alt={text.title}
-          style={{ maxWidth: '120px', width: '100%', height: 'auto', borderRadius: 8, cursor: 'pointer', display: 'block', margin: '0 auto' }}
+        <button
+          type="button"
+          aria-label={text.title}
           onClick={() => onOpen(file, text.title)}
-        />
+          style={{ border: 0, padding: 0, background: 'transparent', maxWidth: 120, width: '100%' }}
+        >
+          <PortfolioImage
+            src={file}
+            thumbnail
+            alt={text.title}
+            style={{ width: '100%', height: 'auto', borderRadius: 8, display: 'block' }}
+          />
+          {file === certOasis && (
+            <span className="d-block text-muted mt-1" style={{ fontSize: '0.75rem' }}>
+              {tr({ en: 'OASIS-6 completion certificate', ko: 'OASIS-6 이수증', ru: 'Сертификат OASIS-6', uz: 'OASIS-6 bitirganlik sertifikati' }, lang)}
+            </span>
+          )}
+        </button>
       )}
     </Col>
     <Col md={10} xs={8}>
@@ -113,8 +132,11 @@ const Home = () => {
       <Row className="align-items-center">
         {/* Avatar + Intro */}
         <Col md={4} className="text-center mb-4 mb-md-0">
-          <img
+          <PortfolioImage
             src={avatar}
+            loading="eager"
+            fetchPriority="high"
+            sizes="200px"
             alt="Abbos Aliboev"
             style={{ maxWidth: 200, width: '100%', height: 'auto' }}
           />

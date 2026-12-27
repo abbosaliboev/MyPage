@@ -1,9 +1,10 @@
 import React from 'react';
-import { Container, Row, Col, Image } from 'react-bootstrap';
-import Img1 from '../assets/logo192.png';
-import Img2 from '../assets/logo192.png';
-import Img3 from '../assets/logo192.png';
-import Img4 from '../assets/logo192.png';
+import { Container, Row, Col } from 'react-bootstrap';
+import PortfolioImage from '../components/PortfolioImage';
+import Img1 from '../assets/optimized/logo192.webp';
+import Img2 from '../assets/optimized/logo192.webp';
+import Img3 from '../assets/optimized/logo192.webp';
+import Img4 from '../assets/optimized/logo192.webp';
 
 const Gallery = () => {
   return (
@@ -11,34 +12,38 @@ const Gallery = () => {
       <h2 className="mb-4 text-center">Gallery</h2>
       <Row className="g-3">
         <Col xs={12} md={6} className="text-center">
-          <Image
+          <PortfolioImage
             src={Img1}
-            rounded
-            className="d-block mx-auto"
+            alt="React"
+            sizes="300px"
+            className="d-block mx-auto rounded"
             style={{ maxWidth: '300px', height: 'auto' }}
           />
         </Col>
         <Col xs={12} md={6} className="text-center">
-          <Image
+          <PortfolioImage
             src={Img2}
-            rounded
-            className="d-block mx-auto"
+            alt="React"
+            sizes="300px"
+            className="d-block mx-auto rounded"
             style={{ maxWidth: '300px', height: 'auto' }}
           />
         </Col>
         <Col xs={12} md={6} className="text-center">
-          <Image
+          <PortfolioImage
             src={Img3}
-            rounded
-            className="d-block mx-auto"
+            alt="React"
+            sizes="300px"
+            className="d-block mx-auto rounded"
             style={{ maxWidth: '300px', height: 'auto' }}
           />
         </Col>
         <Col xs={12} md={6} className="text-center">
-          <Image
+          <PortfolioImage
             src={Img4}
-            rounded
-            className="d-block mx-auto"
+            alt="React"
+            sizes="300px"
+            className="d-block mx-auto rounded"
             style={{ maxWidth: '300px', height: 'auto' }}
           />
         </Col>

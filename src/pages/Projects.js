@@ -1,24 +1,25 @@
 import { useState } from 'react';
+import PortfolioImage from '../components/PortfolioImage';
 import { Container, Card, Nav } from 'react-bootstrap';
 import { useLanguage } from '../context/LanguageContext';
 import { tr, teamProjects, personalProjects } from '../i18n/data';
 
-import EZIPImg from '../assets/EZIP.png';
-import SafetyImg from '../assets/SafetyAI.png';
-import VoidaImg from '../assets/VoidaAI.png';
-import AICOMSImg from '../assets/AICOMS.png';
-import FallImg from '../assets/FallDetection.png';
-import CrosswalkImg from '../assets/ai_smart_crosswalk.png';
-import PrettyImg from '../assets/PrettyEyes.png';
-import PlantopiaImg from '../assets/Plantopia.png';
-import TartibAIImg from '../assets/tartibai.png';
-import SafarTourImg from '../assets/safartour.png';
-import TillatandirImg from '../assets/tillatandir.png';
-import LibraryImg from '../assets/library.png';
-import IDCoolImg from '../assets/Icon_IDCool.png';
-import SmartSafetyGuardImg from '../assets/Icon_SmartSafetyGuard.png';
-import MobiCareImg from '../assets/Icon_MobiCare.png';
-import WorkerAbnormalImg from '../assets/Icon_WorkerAbnormal_Detection.png';
+import EZIPImg from '../assets/optimized/ezip.webp';
+import SafetyImg from '../assets/optimized/safetyai.webp';
+import VoidaImg from '../assets/optimized/voidaai.webp';
+import AICOMSImg from '../assets/optimized/aicoms.webp';
+import FallImg from '../assets/optimized/falldetection.webp';
+import CrosswalkImg from '../assets/optimized/ai-smart-crosswalk.webp';
+import PrettyImg from '../assets/optimized/prettyeyes.webp';
+import PlantopiaImg from '../assets/optimized/plantopia.webp';
+import TartibAIImg from '../assets/optimized/tartibai.webp';
+import SafarTourImg from '../assets/optimized/safartour.webp';
+import TillatandirImg from '../assets/optimized/tillatandir.webp';
+import LibraryImg from '../assets/optimized/library.webp';
+import IDCoolImg from '../assets/optimized/icon-idcool.webp';
+import SmartSafetyGuardImg from '../assets/optimized/icon-smartsafetyguard.webp';
+import MobiCareImg from '../assets/optimized/icon-mobicare.webp';
+import WorkerAbnormalImg from '../assets/optimized/icon-workerabnormal-detection.webp';
 
 // Image map by project id for team projects
 const teamImages = { 1: PrettyImg, 2: PlantopiaImg, 3: SafetyImg, 4: VoidaImg, 5: AICOMSImg, 6: FallImg, 7: CrosswalkImg, 8: EZIPImg, 9: IDCoolImg, 10: SmartSafetyGuardImg, 11: MobiCareImg };
@@ -33,8 +34,9 @@ const ProjectCard = ({ project, showRole, lang, labels }) => (
     onMouseLeave={(e) => e.currentTarget.classList.replace('shadow', 'shadow-sm')}
   >
     {project.image && (
-      <Card.Img
+      <PortfolioImage
         src={project.image}
+        thumbnail
         alt={tr(project.title, lang)}
         className="img-fluid rounded"
         style={{ width: '100%', maxWidth: '150px', height: 'auto', objectFit: 'cover' }}
@@ -48,6 +50,7 @@ const ProjectCard = ({ project, showRole, lang, labels }) => (
         )}
       </Card.Title>
       <Card.Text>{tr(project.description, lang)}</Card.Text>
+      {project.achievement && <Card.Text className="text-success">{tr(project.achievement, lang)}</Card.Text>}
       <div>
         <p className="mb-1 text-muted">
           <strong>{labels.status}:</strong>{' '}

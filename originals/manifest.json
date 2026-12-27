@@ -1,0 +1,272 @@
+[
+  {
+    "path": "CEDC_award.pdf",
+    "bytes": 554103,
+    "sha256": "c7aabea494bc32f8ed3aeafcb2285ce5ec7a3533cd5371b28988b3dbdbc02da1"
+  },
+  {
+    "path": "Capstone_Award.PDF",
+    "bytes": 520871,
+    "sha256": "880b39388f31228b8366906b20a2ac6506a171381a34a720dd48744eb0c7ca3b"
+  },
+  {
+    "path": "Certi_Startup.JPG",
+    "bytes": 753685,
+    "sha256": "75dc655b5a75d4902b8dc446739588aba8489e5515b06c0c839f1817c76e2dd0"
+  },
+  {
+    "path": "public/assets/avatar.png",
+    "bytes": 262538,
+    "sha256": "1dcdc12f64746002719ea990fd72a93201a435491a4cdac352d19e0dc621bb8c"
+  },
+  {
+    "path": "public/assets/my_photo.JPG",
+    "bytes": 2239482,
+    "sha256": "7410f03a2a721449c870a57a96782bdbacc7761d78bd5aa56cac379611b59cf8"
+  },
+  {
+    "path": "public/avatar.png",
+    "bytes": 262538,
+    "sha256": "1dcdc12f64746002719ea990fd72a93201a435491a4cdac352d19e0dc621bb8c"
+  },
+  {
+    "path": "public/favicon.ico",
+    "bytes": 165662,
+    "sha256": "ea4fd567ee0fd09529d21392ee1033157e3c3da14900e1bd049f3cc125176daa"
+  },
+  {
+    "path": "public/logo.ico",
+    "bytes": 165662,
+    "sha256": "ea4fd567ee0fd09529d21392ee1033157e3c3da14900e1bd049f3cc125176daa"
+  },
+  {
+    "path": "public/logo192.png",
+    "bytes": 4892,
+    "sha256": "b6316331582466bf1186be63550bcbfdb6c7ea89d98fea93bbe576c647a81fb3"
+  },
+  {
+    "path": "public/my_photo.JPG",
+    "bytes": 2239482,
+    "sha256": "7410f03a2a721449c870a57a96782bdbacc7761d78bd5aa56cac379611b59cf8"
+  },
+  {
+    "path": "src/assets/AICOMS.png",
+    "bytes": 126391,
+    "sha256": "ba21238cb69763da142687bbc9c2c774450f389f4d60d767d6962c9c68bb8731"
+  },
+  {
+    "path": "src/assets/CV_Abbos.pdf",
+    "bytes": 251947,
+    "sha256": "c2ed1df5bf418034dbbeede0a09d2fe6ba3287c1aa1d29e3bf2ffb1eacf016cb"
+  },
+  {
+    "path": "src/assets/Certi-EKC2026-Volunteerpng.png",
+    "bytes": 323541,
+    "sha256": "cdad52cec6b131cf3f218652d4ad3d1337bf410b6846c1fc092174e8b5baf4e4"
+  },
+  {
+    "path": "src/assets/Certi-EKC2026_Atten.png",
+    "bytes": 219626,
+    "sha256": "52c43684d1f5938e3d634d47d19dbdeac98d040d904f48bcaecce997ff471adb"
+  },
+  {
+    "path": "src/assets/Certi-EKC2026_Present.png",
+    "bytes": 228704,
+    "sha256": "0b049bf3b4cee9699105a685462342a2737f505753bf5a2dcf777e34f9193c7e"
+  },
+  {
+    "path": "src/assets/Certi-Hakhaton.png",
+    "bytes": 1062873,
+    "sha256": "e588e7a94738a0c105fb8bc90cd0d87c6ab147c370b8621ac482a2a58efcb27c"
+  },
+  {
+    "path": "src/assets/Certi-Language.png",
+    "bytes": 333824,
+    "sha256": "1da44b56c47ac6fb123ae009712ecc1b68025b181dc30003c321158dbe679462"
+  },
+  {
+    "path": "src/assets/Certi-LevelUp.png",
+    "bytes": 2728644,
+    "sha256": "518efbdd3270e14f96dfab84eb75224df481a757c9d94b14b8e6dea7626ee50d"
+  },
+  {
+    "path": "src/assets/Certi-Topik.png",
+    "bytes": 443856,
+    "sha256": "56a3769837d95ad281e235e42d16c92db9f026f73260c649f05160516528b3ab"
+  },
+  {
+    "path": "src/assets/Certi_3d.png",
+    "bytes": 811175,
+    "sha256": "aa88c5c15b488781025835c63b24efb98a705b8e719ea34da73af552835b889a"
+  },
+  {
+    "path": "src/assets/Certi_AI_Fluence.png",
+    "bytes": 42534,
+    "sha256": "aa02c03dd0f3ccec39f4118b28b4a08e9d421ae79cb514c0bc079829fe0dab34"
+  },
+  {
+    "path": "src/assets/Certi_Advisor.png",
+    "bytes": 2672449,
+    "sha256": "68c29ef7814aad62a432c7f1cb43cf3e5c9a03115eb106022ad037b3cd3d79aa"
+  },
+  {
+    "path": "src/assets/Certi_Claude.png",
+    "bytes": 35782,
+    "sha256": "6e2a978726c1bb22f1073a0ad5eaffcfe566f76cbb4b56759b68208a49bb6100"
+  },
+  {
+    "path": "src/assets/Certi_Seoul_global_center.png",
+    "bytes": 503108,
+    "sha256": "726cccbf2699f5cfa8295a01d46cad9b062eb09b6dddcd345cc5a54952d72f1e"
+  },
+  {
+    "path": "src/assets/EZIP.png",
+    "bytes": 6787,
+    "sha256": "6f0fe17258154731b1b3cf28f4974b87c8c1d5c702628cde5c4353ddc8100798"
+  },
+  {
+    "path": "src/assets/FallDetection.png",
+    "bytes": 93090,
+    "sha256": "ac94d41939cea0005d914717ebb70a192aa781f4f0f73a3288937f02e6988fc5"
+  },
+  {
+    "path": "src/assets/ICCAS_Silver_award.png",
+    "bytes": 1395455,
+    "sha256": "13e208b06617374f5c9ee3415c5798c467271f2538308d1b52128edfe04db56b"
+  },
+  {
+    "path": "src/assets/Icon_IDCool.png",
+    "bytes": 808990,
+    "sha256": "39fcbb5621f79514a8d1368809e50ddd766c30ed4405a46d533f2fe7ce1d5ce6"
+  },
+  {
+    "path": "src/assets/Icon_MobiCare.png",
+    "bytes": 1403956,
+    "sha256": "d14664ee86b5816507550e5ffaa983bb14f449ddbd6458b825ca38d4b5d26645"
+  },
+  {
+    "path": "src/assets/Icon_SmartSafetyGuard.png",
+    "bytes": 762186,
+    "sha256": "9f715c57ca158d32a54f79b0b1872b7652242a9f8a00bb66cb37a15be713206c"
+  },
+  {
+    "path": "src/assets/Icon_WorkerAbnormal_Detection.png",
+    "bytes": 815264,
+    "sha256": "3f3b183f6fb808310ec29a405ee3239ec2be8fe9bbf92999da152002bc9e4ba6"
+  },
+  {
+    "path": "src/assets/MobiCare_Poster_EKC2026.jpg",
+    "bytes": 733010,
+    "sha256": "a2ad4a486e8255b828badabab73f9ee3c70f43f460ae8474d79bc046752467e8"
+  },
+  {
+    "path": "src/assets/Plantopia.png",
+    "bytes": 20236,
+    "sha256": "6fc1ce6d6377fbdaf9e1783796d019cb4b28aa87f81635c68a8513d31a044c60"
+  },
+  {
+    "path": "src/assets/Poster.jpg",
+    "bytes": 30537656,
+    "sha256": "b7e2e017a3fad4f8b10460ed51389a40203794f1a1addbc67773731495bf87e9"
+  },
+  {
+    "path": "src/assets/PrettyEyes.png",
+    "bytes": 90371,
+    "sha256": "deb4801ea2dc86dde8e89c990e6b48dc6c52db8552da1210e8070f6a7dc9f1e3"
+  },
+  {
+    "path": "src/assets/SafetyAI.png",
+    "bytes": 42968,
+    "sha256": "a4f01d51ef419522ef0b37bb61e0629ef893040e93c6b3228fb9a5c74aa07b23"
+  },
+  {
+    "path": "src/assets/VoidaAI.png",
+    "bytes": 42502,
+    "sha256": "4a612dbadd1aa4a55928cfaf6975480e2e9b2fbaa5023cec4c0b0ed29f528397"
+  },
+  {
+    "path": "src/assets/ai_smart_crosswalk.png",
+    "bytes": 1023483,
+    "sha256": "c4bc4832e114742bf9d5db3841b6d29174c5001a092304848ec4555aeca23361"
+  },
+  {
+    "path": "src/assets/avatar.png",
+    "bytes": 262538,
+    "sha256": "1dcdc12f64746002719ea990fd72a93201a435491a4cdac352d19e0dc621bb8c"
+  },
+  {
+    "path": "src/assets/award-2024-1.png",
+    "bytes": 894846,
+    "sha256": "c70997cf49875a773429981d93447b5ea08631cf622f36ec674e9cd5a1f85585"
+  },
+  {
+    "path": "src/assets/award-2024-2.png",
+    "bytes": 1410744,
+    "sha256": "ac1cbbcf61bed2161109da439b36869a50f8d0ea0aec65e725b0bc3294fc2c82"
+  },
+  {
+    "path": "src/assets/award-LevelUp.png",
+    "bytes": 480167,
+    "sha256": "cfaac34744bc2d1ea6195d72b14eaeb104abf23d8a3834464643226fc23f716a"
+  },
+  {
+    "path": "src/assets/award-SPED.png",
+    "bytes": 712169,
+    "sha256": "4494462c8cd3e392fa6290e7c32bfb1df979044b23dd096c82afc45bb943cb06"
+  },
+  {
+    "path": "src/assets/library.png",
+    "bytes": 321332,
+    "sha256": "ee7b76db2effb1845ecd2fcb7143edc8ee31c4a3cb4d2c6301897c72a5db242b"
+  },
+  {
+    "path": "src/assets/logo192.png",
+    "bytes": 4892,
+    "sha256": "b6316331582466bf1186be63550bcbfdb6c7ea89d98fea93bbe576c647a81fb3"
+  },
+  {
+    "path": "src/assets/my_photo.JPG",
+    "bytes": 2239482,
+    "sha256": "7410f03a2a721449c870a57a96782bdbacc7761d78bd5aa56cac379611b59cf8"
+  },
+  {
+    "path": "src/assets/my_photo2.JPG",
+    "bytes": 3117906,
+    "sha256": "23904e380cc6f693ea1001f9301a9ebfb7b010234f3a00b822a92734dfb40a07"
+  },
+  {
+    "path": "src/assets/my_photo3.JPG",
+    "bytes": 7860804,
+    "sha256": "22b9c33dadcb06d2988454bdd70aeafb64aa150908ad64fa518165b3ea1a0199"
+  },
+  {
+    "path": "src/assets/my_photo4.JPG",
+    "bytes": 2904236,
+    "sha256": "15d4bd3a2448d42fcf644837bc19ca69da05e5317a7a1dcbefb2d4272ff4a689"
+  },
+  {
+    "path": "src/assets/my_photo5.JPG",
+    "bytes": 8287251,
+    "sha256": "8b0e568a2069baa8f993b55b782cb39e042e02c6bf36b5d9a3d4808a9dbad422"
+  },
+  {
+    "path": "src/assets/my_photo6.JPG",
+    "bytes": 1718041,
+    "sha256": "c124635c03bf04fe9964d8c4fce033327be3fb7c9097fc2ab6a80b6ec6c1b635"
+  },
+  {
+    "path": "src/assets/safartour.png",
+    "bytes": 25925,
+    "sha256": "2a389b79f36b56a7621a6d7297fb51536e00464fb502d4ad33d23e8345b2c09e"
+  },
+  {
+    "path": "src/assets/tartibai.png",
+    "bytes": 114274,
+    "sha256": "69c24eb255d146772b026424481b9085e7a60ddbd0edf88f7da4f16e377f6c13"
+  },
+  {
+    "path": "src/assets/tillatandir.png",
+    "bytes": 137360,
+    "sha256": "db51ef96f1af123b4f79b09b6c5b17abb9c54f31a1658468bbf8e4f52a4c7541"
+  }
+]

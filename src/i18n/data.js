@@ -173,6 +173,12 @@ export const teamProjects = [
       ru: 'Продолжающийся дипломный проект по созданию платформы мониторинга и клиентского сервиса для промышленных холодильных систем (холодильные склады, холодильные цепи, химические заводы), заменяющей ручное управление по телефону/KakaoTalk/Excel централизованной системой. Состоит из backend на FastAPI (сбор данных с датчиков в реальном времени, агрегация статистики, REST API, веб-панель) и мобильного приложения на Flutter с мониторингом в реальном времени, алармами, удалённым управлением, чат-ботом для диагностики и тёмной темой. В команде отвечаю за мобильное приложение на Flutter в роли Mobile Developer. Начат в мае 2026 года, всё ещё в разработке.',
       uz: "Sanoat sovutish tizimlari (sovutgich omborlar, cold chain, kimyo zavodlari) uchun monitoring va mijozlarga xizmat ko'rsatish platformasini yaratishga qaratilgan, hozirda davom etayotgan bitiruv loyihasi. Telefon/KakaoTalk/Excel orqali qo'lda kuzatish o'rniga markazlashtirilgan tizim taklif etadi. Real-time sensor ma'lumotlarini qabul qilish, statistikani jamlash, REST API va web dashboardni ta'minlovchi FastAPI backend, hamda real-time monitoring, ogohlantirishlar, masofaviy boshqaruv, diagnostika chatboti va dark mode bilan jihozlangan Flutter mobil ilovasidan iborat. Flutter ilovasi ustida Mobile Developer sifatida ishlayapman. 2026-yil may oyida boshlangan va hozirgacha davom etmoqda.",
     },
+    achievement: {
+  "en": "Received the Top Excellence Award (최우수상) for \"Cool eye: Cold Storage Monitor\" with 전설민 and 윤하민 at the 2026 Capstone Design Competition. Presented our graduation project as a poster in the competition held in collaboration with NVIDIA.",
+  "ko": "2026년 캡스톤디자인 경진대회에서 전설민, 윤하민과 함께 \"Cool eye: 냉동창고 감시자\"로 최우수상을 수상했습니다. NVIDIA와 협력하여 개최된 대회에서 졸업 프로젝트를 포스터로 발표했습니다.",
+  "ru": "Получил награду Top Excellence Award (최우수상) за «Cool eye: Cold Storage Monitor» вместе с 전설민 и 윤하민 на конкурсе Capstone Design 2026. Представили дипломный проект в формате постера на конкурсе, проведённом совместно с NVIDIA.",
+  "uz": "2026-yilgi Capstone Design tanlovida 전설민 va 윤하민 bilan \"Cool eye: Sovutgich ombor kuzatuvchisi\" bitiruv loyihamiz uchun Top Excellence Award (최우수상) oldik. NVIDIA bilan hamkorlikda o‘tkazilgan tanlovda loyihamizni poster orqali taqdim etdik."
+},
     status: 'In Progress',
     role: 'Mobile Developer',
     date: '2026-05 ~ Present',
@@ -225,6 +231,18 @@ export const teamProjects = [
     date: '2026-07-06 ~ 2026-07-26',
     link: 'https://github.com/abbosaliboev/ICCAS_2026',
   },
+{
+  "id": 12,
+  "title": "Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns",
+  "description": {
+    "en": "Won the Silver Award with Kim Junhong and Kim Jingu for \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" at CEDC 2026 in Jeju, South Korea. My third international competition, featuring poster and slide presentations.",
+    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\"로 Silver Award를 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
+    "ru": "Получил Silver Award вместе с Kim Junhong и Kim Jingu за «Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns» на CEDC 2026 на Чеджу, Южная Корея. Это мой третий международный конкурс; команда представила постер и презентацию со слайдами.",
+    "uz": "Janubiy Koreyaning Jeju orolida o‘tkazilgan CEDC 2026 musobaqasida Kim Junhong va Kim Jingu bilan \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" loyihasi uchun Silver Award oldik. Bu mening uchinchi xalqaro musobaqam bo‘lib, jamoamiz poster va slaydli taqdimot o‘tkazdi."
+  },
+  "status": "Completed",
+  "date": "Dec 2026"
+},
 ];
 
 export const personalProjects = [
@@ -389,6 +407,18 @@ export const experienceData = [
 ];
 
 export const globalProgramsText = [
+{
+  "title": "CEDC 2026: Creative Engineering Design Competition",
+  "location": "Jeju, South Korea",
+  "date": "Dec 2026",
+  "award": "Silver Award",
+  "description": {
+    "en": "Won the Silver Award with Kim Junhong and Kim Jingu for \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" at CEDC 2026 in Jeju, South Korea. My third international competition, featuring poster and slide presentations.",
+    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\"로 Silver Award를 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
+    "ru": "Получил Silver Award вместе с Kim Junhong и Kim Jingu за «Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns» на CEDC 2026 на Чеджу, Южная Корея. Это мой третий международный конкурс; команда представила постер и презентацию со слайдами.",
+    "uz": "Janubiy Koreyaning Jeju orolida o‘tkazilgan CEDC 2026 musobaqasida Kim Junhong va Kim Jingu bilan \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" loyihasi uchun Silver Award oldik. Bu mening uchinchi xalqaro musobaqam bo‘lib, jamoamiz poster va slaydli taqdimot o‘tkazdi."
+  }
+},
   {
     title: {
       en: 'ICCAS 2026 (International Collegiate Challenge for AI-Assisted Society) & EKC 2026 (Europe-Korea Conference on Science and Technology)',
@@ -604,6 +634,39 @@ export const certificatesText = [
 ];
 
 export const honorsText = [
+{
+  "title": "Silver Award: Battery Detective (CEDC 2026)",
+  "org": "Creative Engineering Design Competition (CEDC 2026), iRE-Asia Consortium",
+  "date": "Dec 22, 2026",
+  "note": {
+    "en": "Won the Silver Award with Kim Junhong and Kim Jingu for \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" at CEDC 2026 in Jeju, South Korea. My third international competition, featuring poster and slide presentations.",
+    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\"로 Silver Award를 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
+    "ru": "Получил Silver Award вместе с Kim Junhong и Kim Jingu за «Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns» на CEDC 2026 на Чеджу, Южная Корея. Это мой третий международный конкурс; команда представила постер и презентацию со слайдами.",
+    "uz": "Janubiy Koreyaning Jeju orolida o‘tkazilgan CEDC 2026 musobaqasida Kim Junhong va Kim Jingu bilan \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" loyihasi uchun Silver Award oldik. Bu mening uchinchi xalqaro musobaqam bo‘lib, jamoamiz poster va slaydli taqdimot o‘tkazdi."
+  }
+},
+{
+  "title": "OASIS-6 & 2026 Global Startup Challenge: OreumAI",
+  "org": "KMAC Global Start-up Immigration Center · OASIS-6",
+  "date": "Dec 7, 2026",
+  "note": {
+    "en": "Won the Encouragement Award and KRW 1,000,000 at the 2026 Global Startup Challenge as team OreumAI. Also completed OASIS-6 (2026, 1st cohort), issued by KMAC Global Start-up Immigration Center. The event took place at SKY31, Lotte World Tower, Seoul. The attached certificate confirms program completion; it is not an award certificate.",
+    "ko": "OreumAI 팀으로 2026 외국인 창업대전에서 장려상과 상금 100만 원을 수상했습니다. KMAC 글로벌창업이민센터의 OASIS-6(2026년 1차)도 이수했습니다. 대회는 서울 롯데월드타워 SKY31에서 열렸습니다. 첨부된 증서는 수상 증서가 아닌 교육과정 이수증입니다.",
+    "ru": "В составе команды OreumAI получил Encouragement Award и 1 000 000 KRW на Global Startup Challenge 2026. Также завершил OASIS-6 (1-й поток 2026 года) в KMAC Global Start-up Immigration Center. Мероприятие прошло в SKY31, Lotte World Tower, Сеул. Приложенный сертификат подтверждает завершение программы, а не получение награды.",
+    "uz": "OreumAI jamoasi bilan 2026 Global Startup Challenge tanlovida Encouragement Award va 1 000 000 KRW mukofot oldik. Shuningdek, KMAC Global Start-up Immigration Center tashkil etgan OASIS-6 dasturini (2026-yil, 1-guruh) yakunladim. Tadbir Seuldagi Lotte World Tower, SKY31’da bo‘lib o‘tdi. Ilova qilingan hujjat mukofotni emas, dasturni tugatganlikni tasdiqlaydi."
+  }
+},
+{
+  "title": "Top Excellence Award: Cool eye (2026 Capstone Design Competition)",
+  "org": "Chungbuk National University, College of Electrical and Computer Engineering",
+  "date": "Nov 24, 2026",
+  "note": {
+    "en": "Received the Top Excellence Award (최우수상) for \"Cool eye: Cold Storage Monitor\" with 전설민 and 윤하민 at the 2026 Capstone Design Competition. Presented our graduation project as a poster in the competition held in collaboration with NVIDIA.",
+    "ko": "2026년 캡스톤디자인 경진대회에서 전설민, 윤하민과 함께 \"Cool eye: 냉동창고 감시자\"로 최우수상을 수상했습니다. NVIDIA와 협력하여 개최된 대회에서 졸업 프로젝트를 포스터로 발표했습니다.",
+    "ru": "Получил награду Top Excellence Award (최우수상) за «Cool eye: Cold Storage Monitor» вместе с 전설민 и 윤하민 на конкурсе Capstone Design 2026. Представили дипломный проект в формате постера на конкурсе, проведённом совместно с NVIDIA.",
+    "uz": "2026-yilgi Capstone Design tanlovida 전설민 va 윤하민 bilan \"Cool eye: Sovutgich ombor kuzatuvchisi\" bitiruv loyihamiz uchun Top Excellence Award (최우수상) oldik. NVIDIA bilan hamkorlikda o‘tkazilgan tanlovda loyihamizni poster orqali taqdim etdik."
+  }
+},
   {
     title: 'Silver Award: MobiCare (ICCAS 2026)',
     org: 'International Collegiate Challenge for AI-Assisted Society (ICCAS 2026), Euro-Korean Women Scientists and Engineers Association',
