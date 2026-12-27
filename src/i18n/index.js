@@ -34,7 +34,7 @@ export const translations = {
       title: 'About Me',
       p1: "I'm <strong>Aliboev Abbos</strong>, a <strong>Computer Science student</strong> at <strong>Chungbuk National University</strong>. I began my studies in <strong>2023</strong>, and in <strong>2024</strong>, I was selected as a <strong>scholarship intern</strong> at the <strong>Data Analytics Lab (DaLab)</strong> within CBNU. Since <strong>2025</strong>, my major has been officially <strong>Artificial Intelligence</strong>.",
       p2: "My main interests include <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing,</strong> and <strong>Web Development (Frontend)</strong>. I love building intelligent systems that are both scalable and user-friendly.",
-      p3: "Currently, I am conducting research on <strong>Fall Detection</strong> using AI and Computer Vision techniques.",
+      p3: "I completed research on <strong>Fall Detection</strong> using AI and Computer Vision techniques.",
     },
   },
   ko: {
@@ -72,7 +72,7 @@ export const translations = {
       title: '저에 대해',
       p1: '저는 <strong>충북대학교</strong> <strong>소프트웨어학부 인공지능전공</strong>에 재학 중인 <strong>Aliboev Abbos</strong>입니다. <strong>2023년</strong>에 입학하여 <strong>2024년</strong>에 충북대학교 <strong>Data Analytics Lab (DaLab)</strong>에서 <strong>장학 인턴</strong>으로 선발되었습니다. <strong>2025년</strong>부터는 전공이 공식적으로 <strong>Artificial Intelligence</strong>로 변경되었습니다.',
       p2: '주요 관심 분야는 <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing</strong> 및 <strong>Web Development (Frontend)</strong>입니다. 확장 가능하고 사용자 친화적인 지능형 시스템 구축을 즐깁니다.',
-      p3: '현재 AI 및 Computer Vision 기술을 활용한 <strong>Fall Detection</strong> 연구를 진행하고 있습니다.',
+      p3: 'AI 및 Computer Vision 기술을 활용한 <strong>Fall Detection</strong> 연구를 완료했습니다.',
     },
   },
   ru: {
@@ -110,7 +110,7 @@ export const translations = {
       title: 'Обо мне',
       p1: 'Я <strong>Алибоев Аббос</strong>, студент по направлению <strong>Computer Science</strong> в <strong>Чхунбукском национальном университете</strong>. Начал учёбу в <strong>2023 году</strong>, а в <strong>2024 году</strong> был отобран в качестве <strong>стипендиата-стажёра</strong> в <strong>Data Analytics Lab (DaLab)</strong> при CBNU. С <strong>2025 года</strong> моя специализация официально: <strong>Artificial Intelligence</strong>.',
       p2: 'Мои основные интересы: <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing</strong> и <strong>Web Development (Frontend)</strong>. Я люблю создавать интеллектуальные системы, которые одновременно масштабируемы и удобны для пользователя.',
-      p3: 'В настоящее время провожу исследования по <strong>Fall Detection</strong> с использованием AI и Computer Vision.',
+      p3: 'Завершил исследование по <strong>Fall Detection</strong> с использованием AI и Computer Vision.',
     },
   },
   uz: {
@@ -148,7 +148,7 @@ export const translations = {
       title: 'Men haqimda',
       p1: "Men <strong>Aliboev Abbos</strong>, <strong>Chungbuk Milliy Universiteti</strong>ning <strong>Computer Science</strong> talabasiman. <strong>2023-yilda</strong> o'qishni boshladim va <strong>2024-yilda</strong> CBNU'dagi <strong>Data Analytics Lab (DaLab)</strong>da <strong>stipendiyali stajiyor</strong> sifatida tanlandim. <strong>2025-yildan</strong> boshlab ixtisosligim rasman <strong>Artificial Intelligence</strong>ga o'zgartirildi.",
       p2: "Asosiy qiziqishlarim: <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing</strong> va <strong>Web Development (Frontend)</strong>. Men kengaytiriladigan va foydalanuvchilar uchun qulay aqlli tizimlar qurishni yaxshi ko'raman.",
-      p3: "Hozirda AI va Computer Vision texnikalaridan foydalangan holda <strong>Fall Detection</strong> bo'yicha tadqiqot olib bormoqdaman.",
+      p3: "AI va Computer Vision texnikalaridan foydalangan holda <strong>Fall Detection</strong> bo'yicha tadqiqotni yakunladim.",
     },
   },
 };

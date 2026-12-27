@@ -97,9 +97,9 @@ export const teamProjects = [
       ru: 'Создал real-time многокамерную AI систему мониторинга безопасности для промышленных сред на Python, React 19, Django REST Framework, YOLOv8/YOLOv11, TensorRT и CUDA. Обучил модели для обнаружения нарушений (шлем, жилет, голова, огонь, дым). Устранил 7 узких мест (блокировки GPU, утечки потоков, перегрузка БД) при 4+ одновременных RTSP-камерах, FPS вырос на 38,5%. Объединил модели PPE и Pose Estimation с помощью архитектуры Shared Backbone: сжал модель с 42 МБ до 7,8 МБ и увеличил FPS системы на 92%. Интегрировал пайплайн Fall Detection (Pose + TCN + BotSort) и развернул систему на Embedded-устройствах (Jetson Orin Nano, Jetson Developer Kit).',
       uz: "Python, React 19, Django REST Framework, YOLOv8/YOLOv11, TensorRT va CUDA yordamida sanoat muhiti uchun real-time ko'p kamerali AI xavfsizlik monitoring tizimini qurdim. Kaska, jilet, bosh, olov va tutun qoidabuzarliklarini aniqlaydigan modellarni o'qitdim. 4 tadan ortiq bir vaqtdagi RTSP kameralarda GPU blokirovkasi, thread sizib chiqishi, DB ortiqcha yuklanishi kabi 7 ta bir vaqtdagi muammoni hal qildim, natijada FPS 38,5% oshdi. PPE aniqlash va Pose Estimation modellarini Shared Backbone arxitekturasi orqali birlashtirdim: model hajmini 42 MB dan 7,8 MB ga siqdim va tizim FPS'ini 92% oshirdim. Fall Detection pipeline'ini (Pose + TCN + BotSort) integratsiya qildim va Embedded qurilmalarga (Jetson Orin Nano, Jetson Developer Kit) joylashtirdim.",
     },
-    status: 'In Progress',
+    status: 'Completed',
     role: 'UI/UX Designer, Frontend Developer, AI Integration Assistant, Intern',
-    date: '2025-03 ~ Present',
+    date: '2025-03 ~ 2026-12-31',
     link: null,
   },
   {
@@ -116,9 +116,9 @@ export const teamProjects = [
       ru: 'Исследовательский проект по обнаружению падений человека с помощью Computer Vision и Machine Learning для повышения безопасности в умных средах.',
       uz: "Aqlli muhitlarda xavfsizlikni oshirish uchun Computer Vision va Machine Learning yordamida insonning yiqilishini aniqlashga qaratilgan tadqiqot loyihasi.",
     },
-    status: 'In Progress',
+    status: 'Completed',
     role: 'Researcher, AI Developer',
-    date: '2025-07-01 ~ Present',
+    date: '2025-07-01 ~ 2026-12-31',
     link: 'https://github.com/abbosaliboev/fall-detection-research.git',
   },
   {
@@ -168,10 +168,10 @@ export const teamProjects = [
       uz: 'IDCool: Aqlli Mijozlarga Xizmat va Integratsiyalashgan Monitoring Platformasi (Bitiruv Loyihasi)',
     },
     description: {
-      en: 'Ongoing graduation capstone project building a monitoring and customer-care platform for industrial refrigeration systems (cold storage, cold chains, chemical plants), replacing manual phone/KakaoTalk/Excel-based supervision with a centralized system. Consists of a FastAPI backend (real-time sensor ingestion, stats aggregation, REST API, web dashboard) and a Flutter mobile app with real-time unit monitoring, alarms, remote control toggles, a troubleshooting chatbot, and dark mode. Working as Mobile Developer on the Flutter app. Started in May 2026 and still in progress.',
-      ko: '산업용 냉동/냉장 시스템(냉동 창고, 콜드체인, 화학 공장)을 위한 모니터링·고객 케어 플랫폼을 구축하는 진행 중인 졸업 프로젝트로, 전화·카카오톡·엑셀 기반의 수기 관리 방식을 중앙화된 시스템으로 대체합니다. 실시간 센서 수집, 통계 집계, REST API, 웹 대시보드를 제공하는 FastAPI 백엔드와, 실시간 유닛 모니터링·알람·원격 제어·트러블슈팅 챗봇·다크 모드를 갖춘 Flutter 모바일 앱으로 구성됩니다. Flutter 앱 개발을 Mobile Developer로 담당하고 있습니다. 2026년 5월에 시작해 현재도 진행 중입니다.',
-      ru: 'Продолжающийся дипломный проект по созданию платформы мониторинга и клиентского сервиса для промышленных холодильных систем (холодильные склады, холодильные цепи, химические заводы), заменяющей ручное управление по телефону/KakaoTalk/Excel централизованной системой. Состоит из backend на FastAPI (сбор данных с датчиков в реальном времени, агрегация статистики, REST API, веб-панель) и мобильного приложения на Flutter с мониторингом в реальном времени, алармами, удалённым управлением, чат-ботом для диагностики и тёмной темой. В команде отвечаю за мобильное приложение на Flutter в роли Mobile Developer. Начат в мае 2026 года, всё ещё в разработке.',
-      uz: "Sanoat sovutish tizimlari (sovutgich omborlar, cold chain, kimyo zavodlari) uchun monitoring va mijozlarga xizmat ko'rsatish platformasini yaratishga qaratilgan, hozirda davom etayotgan bitiruv loyihasi. Telefon/KakaoTalk/Excel orqali qo'lda kuzatish o'rniga markazlashtirilgan tizim taklif etadi. Real-time sensor ma'lumotlarini qabul qilish, statistikani jamlash, REST API va web dashboardni ta'minlovchi FastAPI backend, hamda real-time monitoring, ogohlantirishlar, masofaviy boshqaruv, diagnostika chatboti va dark mode bilan jihozlangan Flutter mobil ilovasidan iborat. Flutter ilovasi ustida Mobile Developer sifatida ishlayapman. 2026-yil may oyida boshlangan va hozirgacha davom etmoqda.",
+      en: 'Completed graduation capstone project that built a monitoring and customer-care platform for industrial refrigeration systems (cold storage, cold chains, chemical plants), replacing manual phone/KakaoTalk/Excel-based supervision with a centralized system. Consists of a FastAPI backend (real-time sensor ingestion, stats aggregation, REST API, web dashboard) and a Flutter mobile app with real-time unit monitoring, alarms, remote control toggles, a troubleshooting chatbot, and dark mode. Worked as Mobile Developer on the Flutter app. Developed from May to December 31, 2026.',
+      ko: '산업용 냉동/냉장 시스템(냉동 창고, 콜드체인, 화학 공장)을 위한 모니터링·고객 케어 플랫폼을 구축한 졸업 프로젝트로, 전화·카카오톡·엑셀 기반의 수기 관리 방식을 중앙화된 시스템으로 대체합니다. 실시간 센서 수집, 통계 집계, REST API, 웹 대시보드를 제공하는 FastAPI 백엔드와, 실시간 유닛 모니터링·알람·원격 제어·트러블슈팅 챗봇·다크 모드를 갖춘 Flutter 모바일 앱으로 구성됩니다. Flutter 앱 개발을 Mobile Developer로 담당했습니다. 2026년 5월에 시작해 2026년 12월 31일에 완료했습니다.',
+      ru: 'Завершённый дипломный проект по созданию платформы мониторинга и клиентского сервиса для промышленных холодильных систем (холодильные склады, холодильные цепи, химические заводы), заменяющей ручное управление по телефону/KakaoTalk/Excel централизованной системой. Состоит из backend на FastAPI (сбор данных с датчиков в реальном времени, агрегация статистики, REST API, веб-панель) и мобильного приложения на Flutter с мониторингом в реальном времени, алармами, удалённым управлением, чат-ботом для диагностики и тёмной темой. В команде отвечал за мобильное приложение на Flutter в роли Mobile Developer. Начат в мае 2026 года и завершён 31 декабря 2026 года.',
+      uz: "Sanoat sovutish tizimlari (sovutgich omborlar, cold chain, kimyo zavodlari) uchun monitoring va mijozlarga xizmat ko'rsatish platformasini yaratishga qaratilgan, yakunlangan bitiruv loyihasi. Telefon/KakaoTalk/Excel orqali qo'lda kuzatish o'rniga markazlashtirilgan tizim taklif etadi. Real-time sensor ma'lumotlarini qabul qilish, statistikani jamlash, REST API va web dashboardni ta'minlovchi FastAPI backend, hamda real-time monitoring, ogohlantirishlar, masofaviy boshqaruv, diagnostika chatboti va dark mode bilan jihozlangan Flutter mobil ilovasidan iborat. Flutter ilovasi ustida Mobile Developer sifatida ishladim. 2026-yil may oyida boshlangan va 2026-yil 31-dekabrda yakunlangan.",
     },
     achievement: {
   "en": "Received the Top Excellence Award (최우수상) for \"Cool eye: Cold Storage Monitor\" with 전설민 and 윤하민 at the 2026 Capstone Design Competition. Presented our graduation project as a poster in the competition held in collaboration with NVIDIA.",
@@ -179,9 +179,9 @@ export const teamProjects = [
   "ru": "Получил награду Top Excellence Award (최우수상) за «Cool eye: Cold Storage Monitor» вместе с 전설민 и 윤하민 на конкурсе Capstone Design 2026. Представили дипломный проект в формате постера на конкурсе, проведённом совместно с NVIDIA.",
   "uz": "2026-yilgi Capstone Design tanlovida 전설민 va 윤하민 bilan \"Cool eye: Sovutgich ombor kuzatuvchisi\" bitiruv loyihamiz uchun Top Excellence Award (최우수상) oldik. NVIDIA bilan hamkorlikda o‘tkazilgan tanlovda loyihamizni poster orqali taqdim etdik."
 },
-    status: 'In Progress',
+    status: 'Completed',
     role: 'Mobile Developer',
-    date: '2026-05 ~ Present',
+    date: '2026-05 ~ 2026-12-31',
     link: 'https://github.com/abbosaliboev/Capstone_Design',
     extraLink: {
       url: 'https://github.com/shavrindas/idcool-software/tree/feature/mobile-app',
@@ -278,8 +278,8 @@ export const personalProjects = [
       ru: "Telegram Bot + Mini App для управления напоминаниями и финансовыми записями (расходы/доходы) голосом и текстом на узбекском языке. За 2 дня после запуска набрал 300+ пользователей.",
       uz: "O'zbek tilida ovoz va matn orqali eslatmalar va moliyaviy yozuvlarni (xarajat/tushum) boshqaruvchi Telegram Bot + Mini App. Ishga tushirilganidan 2 kun ichida 300+ foydalanuvchi yig'ildi.",
     },
-    status: 'In Progress',
-    date: '2026-02-10 ~ Present',
+    status: 'Completed',
+    date: '2026-02-10 ~ 2026-12-31',
     private: true,
   },
   {
