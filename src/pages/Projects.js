@@ -59,9 +59,9 @@ const ProjectCard = ({ project, showRole, lang, labels }) => (
           </span>
         </p>
         {showRole && project.role && (
-          <p className="mb-1 text-muted"><strong>{labels.role}:</strong> {project.role}</p>
+          <p className="mb-1 text-muted"><strong>{labels.role}:</strong> {tr(project.role, lang)}</p>
         )}
-        <p className="mb-1 text-muted"><strong>{labels.date}:</strong> {project.date}</p>
+        <p className="mb-1 text-muted"><strong>{labels.date}:</strong> {tr(project.date, lang)}</p>
         {(project.link || project.extraLink) && (
           <p className="mb-0 d-flex justify-content-between align-items-center flex-wrap">
             {project.link ? (

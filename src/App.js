@@ -8,11 +8,12 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Projects from './pages/Projects';
 import Blog from './pages/Blog';
+import { LANGUAGE_NAMES, SUPPORTED_LANGUAGES } from './i18n/language';
 
-const LANGS = ['en', 'ko', 'ru', 'uz'];
+const LAST_UPDATED = new Date('2026-12-30T00:00:00Z');
 
 function LangSwitcher() {
-  const { language, setLanguage } = useLanguage();
+  const { language, setLanguage, t } = useLanguage();
   const [open, setOpen] = useState(false);
   const ref = useRef(null);
 
@@ -31,32 +32,38 @@ function LangSwitcher() {
   };
 
   return (
-    <div ref={ref} style={{ position: 'relative', marginLeft: '8px' }}>
+    <div ref={ref} onKeyDown={(e) => { if (e.key === 'Escape') setOpen(false); }} style={{ position: 'relative', marginLeft: '8px' }}>
       <button
+        type="button"
+        aria-label={t.labels.selectLanguage}
+        aria-expanded={open}
+        aria-controls="language-options"
         onClick={() => setOpen(!open)}
-        style={{ ...dimStyle, color: 'rgba(255,255,255,0.38)' }}
+        style={{ ...dimStyle, color: 'rgba(255,255,255,0.85)' }}
       >
         {language.toUpperCase()} ▾
       </button>
       {open && (
-        <div style={{
+        <div id="language-options" role="group" aria-label={t.labels.selectLanguage} style={{
           position: 'absolute', right: 0, top: 'calc(100% + 4px)',
           background: '#1e2124', border: '1px solid rgba(255,255,255,0.1)',
           borderRadius: '4px', padding: '4px 0',
-          minWidth: '56px', zIndex: 1050,
+          minWidth: '120px', zIndex: 1050,
         }}>
-          {LANGS.filter(l => l !== language).map(lang => (
+          {SUPPORTED_LANGUAGES.filter(l => l !== language).map(lang => (
             <button
               key={lang}
+              type="button"
+              lang={lang}
               onClick={() => { setLanguage(lang); setOpen(false); }}
               style={{
                 ...dimStyle,
                 display: 'block', width: '100%', textAlign: 'left',
-                color: 'rgba(255,255,255,0.45)',
+                color: 'rgba(255,255,255,0.85)',
                 padding: '5px 12px',
               }}
             >
-              {lang.toUpperCase()}
+              {LANGUAGE_NAMES[lang]}
             </button>
           ))}
         </div>
@@ -66,14 +73,14 @@ function LangSwitcher() {
 }
 
 function AppInner() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
 
   return (
     <Router>
       <Navbar bg="dark" variant="dark" expand="lg" sticky="top">
         <Container>
           <Navbar.Brand as={Link} to="/">Abbos Aliboev</Navbar.Brand>
-          <Navbar.Toggle aria-controls="basic-navbar-nav" />
+          <Navbar.Toggle aria-controls="basic-navbar-nav" aria-label={t.labels.navigation} />
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="ms-auto">
               <Nav.Link as={Link} to="/">{t.nav.home}</Nav.Link>
@@ -108,7 +115,7 @@ function AppInner() {
           </div>
           <p className="mb-0">{t.footer}</p>
           <p className="mb-0" style={{ fontSize: '0.7rem', opacity: 0.3, marginTop: '4px' }}>
-            Last updated: December 30, 2026
+            {t.labels.lastUpdated}: {new Intl.DateTimeFormat(language, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(LAST_UPDATED)}
           </p>
         </Container>
       </footer>

@@ -58,14 +58,14 @@ const DocRow = ({ text, file, lang, onOpen }) => (
       {file && (
         <button
           type="button"
-          aria-label={text.title}
-          onClick={() => onOpen(file, text.title)}
+          aria-label={tr(text.title, lang)}
+          onClick={() => onOpen(file, tr(text.title, lang))}
           style={{ border: 0, padding: 0, background: 'transparent', maxWidth: 120, width: '100%' }}
         >
           <PortfolioImage
             src={file}
             thumbnail
-            alt={text.title}
+            alt={tr(text.title, lang)}
             style={{ width: '100%', height: 'auto', borderRadius: 8, display: 'block' }}
           />
           {file === certOasis && (
@@ -77,12 +77,12 @@ const DocRow = ({ text, file, lang, onOpen }) => (
       )}
     </Col>
     <Col md={10} xs={8}>
-      <h5 className="mb-1"><strong>{text.title}</strong></h5>
+      <h5 className="mb-1"><strong>{tr(text.title, lang)}</strong></h5>
       {(text.org || text.date) && (
         <p className="mb-1">
-          {text.org && <em>{text.org}</em>}
+          {text.org && <em>{tr(text.org, lang)}</em>}
           {text.org && text.date ? ' · ' : ''}
-          {text.date}
+          {tr(text.date, lang)}
         </p>
       )}
       {text.note && (
@@ -97,12 +97,12 @@ const DocRow = ({ text, file, lang, onOpen }) => (
 const GlobalProgramRow = ({ item, image, lang, labels, onOpen }) => (
   <div className="mb-4">
     <h5 className="mb-1"><strong>{tr(item.title, lang)}</strong></h5>
-    <p className="mb-1"><em>{item.location}</em> · {item.date}</p>
+    <p className="mb-1"><em>{tr(item.location, lang)}</em> · {tr(item.date, lang)}</p>
     {item.role && (
-      <p className="mb-1 text-muted" style={{ fontSize: '0.9rem' }}><strong>{labels.role}:</strong> {item.role}</p>
+      <p className="mb-1 text-muted" style={{ fontSize: '0.9rem' }}><strong>{labels.role}:</strong> {tr(item.role, lang)}</p>
     )}
     {item.award && (
-      <p className="mb-1"><strong>{labels.award}:</strong> <span className="fw-bold text-success">{item.award}</span></p>
+      <p className="mb-1"><strong>{labels.award}:</strong> <span className="fw-bold text-success">{tr(item.award, lang)}</span></p>
     )}
     <p className="text-muted" style={{ fontSize: '0.9rem' }}>{tr(item.description, lang)}</p>
     <p className="mb-0 d-flex justify-content-between align-items-center flex-wrap">
@@ -146,7 +146,7 @@ const Home = () => {
         </Col>
 
         <Col md={8}>
-          <h1>I'm <strong>Abbos Aliboev</strong></h1>
+          <h1><strong>Abbos Aliboev</strong></h1>
           <p>{t.home.intro}</p>
           <div className="d-flex gap-2 flex-wrap">
             <a href={cvEnglish} download="Abbos_Aliboev_CV.pdf" target="_blank" rel="noreferrer" className="btn btn-outline-dark btn-sm">
@@ -163,7 +163,7 @@ const Home = () => {
               <ul className="list-unstyled">
                 {educationData.map((ed, i) => (
                   <li key={`edu-${i}`} className="mb-3">
-                    <h5 className="mb-1"><strong>{ed.title}</strong></h5>
+                    <h5 className="mb-1"><strong>{tr(ed.title, language)}</strong></h5>
                     <p className="mb-1">{tr(ed.date, language)}</p>
                     <p className="text-muted" style={{ fontSize: '0.9rem' }}
                       dangerouslySetInnerHTML={{ __html: tr(ed.note, language) }}
@@ -178,8 +178,8 @@ const Home = () => {
               <ul className="list-unstyled">
                 {experienceData.map((e, i) => (
                   <li key={`exp-${i}`} className="mb-3">
-                    <h5 className="mb-1"><strong>{e.title}</strong></h5>
-                    <p className="mb-1">{e.org}</p>
+                    <h5 className="mb-1"><strong>{tr(e.title, language)}</strong></h5>
+                    <p className="mb-1">{tr(e.org, language)}</p>
                     <p className="mb-1"><em>{tr(e.date, language)}</em></p>
                     <p className="text-muted" style={{ fontSize: '0.9rem' }}
                       dangerouslySetInnerHTML={{ __html: tr(e.note, language) }}
@@ -205,10 +205,10 @@ const Home = () => {
           <ul className="list-unstyled">
             {activitiesData.map((a, i) => (
               <li key={`act-${i}`} className="mb-3">
-                <h5 className="mb-1"><strong>{a.title}</strong></h5>
+                <h5 className="mb-1"><strong>{tr(a.title, language)}</strong></h5>
                 <p className="mb-0"><em>{tr(a.role, language)}</em></p>
-                {a.org && <p className="mb-0 text-muted" style={{ fontSize: '0.9rem' }}>{a.org}</p>}
-                <p className="mb-0 text-muted" style={{ fontSize: '0.9rem' }}>{a.date}</p>
+                {a.org && <p className="mb-0 text-muted" style={{ fontSize: '0.9rem' }}>{tr(a.org, language)}</p>}
+                <p className="mb-0 text-muted" style={{ fontSize: '0.9rem' }}>{tr(a.date, language)}</p>
               </li>
             ))}
           </ul>

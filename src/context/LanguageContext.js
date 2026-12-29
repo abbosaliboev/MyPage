@@ -1,16 +1,24 @@
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 import { translations } from '../i18n';
+import { getInitialLanguage, isSupportedLanguage } from '../i18n/language';
 
 const LanguageContext = createContext();
 
 export const LanguageProvider = ({ children }) => {
-  const [language, setLanguage] = useState(
-    localStorage.getItem('lang') || 'en'
-  );
+  const [language, setLanguage] = useState(getInitialLanguage);
+
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
 
   const changeLanguage = (lang) => {
+    if (!isSupportedLanguage(lang)) return;
     setLanguage(lang);
-    localStorage.setItem('lang', lang);
+    try {
+      window.localStorage.setItem('lang', lang);
+    } catch {
+      // The language still changes for this visit when storage is blocked.
+    }
   };
 
   const t = translations[language];
