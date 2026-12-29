@@ -140,7 +140,8 @@ const Home = () => {
             alt="Abbos Aliboev"
             style={{ maxWidth: 200, width: '100%', height: 'auto' }}
           />
-          <p className="mt-3 mb-0">ali@chungbuk.ac.kr</p>
+          <p className="mt-3 mb-0"><a href="mailto:t-autosim@topcore.co.kr">t-autosim@topcore.co.kr</a></p>
+          <p className="mb-0">ali@chungbuk.ac.kr</p>
           <p className="mb-0">abbosaliboyev7@gmail.com</p>
         </Col>
 
@@ -163,7 +164,7 @@ const Home = () => {
                 {educationData.map((ed, i) => (
                   <li key={`edu-${i}`} className="mb-3">
                     <h5 className="mb-1"><strong>{ed.title}</strong></h5>
-                    <p className="mb-1">{ed.date}</p>
+                    <p className="mb-1">{tr(ed.date, language)}</p>
                     <p className="text-muted" style={{ fontSize: '0.9rem' }}
                       dangerouslySetInnerHTML={{ __html: tr(ed.note, language) }}
                     />
@@ -179,7 +180,7 @@ const Home = () => {
                   <li key={`exp-${i}`} className="mb-3">
                     <h5 className="mb-1"><strong>{e.title}</strong></h5>
                     <p className="mb-1">{e.org}</p>
-                    <p className="mb-1"><em>{e.date}</em></p>
+                    <p className="mb-1"><em>{tr(e.date, language)}</em></p>
                     <p className="text-muted" style={{ fontSize: '0.9rem' }}
                       dangerouslySetInnerHTML={{ __html: tr(e.note, language) }}
                     />

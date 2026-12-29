@@ -3,7 +3,7 @@ export const translations = {
     nav: { home: 'Home', about: 'About', projects: 'Projects', blog: 'Blog' },
     footer: '© 2026 Abbos Aliboev. All rights reserved.',
     home: {
-      intro: "I'm from Uzbekistan and currently studying Computer Science at Chungbuk National University in South Korea. My main interests include AI, Deep Learning, Computer Vision, Smart Manufacturing and Web development. This site serves as my portfolio to showcase my projects, blog posts, and works.",
+      intro: "I'm an AI Engineer at Top Core System in South Korea, working full-time since December 2026. My focus is Computer Vision, internal AI platforms, robot vision, Vision-Language-Action (VLA) models, and robotic arms. Originally from Uzbekistan, I study Artificial Intelligence at Chungbuk National University and expect to graduate in February 2027.",
       education: 'Education',
       experience: 'Experience',
       globalPrograms: 'International Programs & Competitions',
@@ -32,16 +32,16 @@ export const translations = {
     },
     about: {
       title: 'About Me',
-      p1: "I'm <strong>Aliboev Abbos</strong>, a <strong>Computer Science student</strong> at <strong>Chungbuk National University</strong>. I began my studies in <strong>2023</strong>, and in <strong>2024</strong>, I was selected as a <strong>scholarship intern</strong> at the <strong>Data Analytics Lab (DaLab)</strong> within CBNU. Since <strong>2025</strong>, my major has been officially <strong>Artificial Intelligence</strong>.",
-      p2: "My main interests include <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing,</strong> and <strong>Web Development (Frontend)</strong>. I love building intelligent systems that are both scalable and user-friendly.",
-      p3: "I completed research on <strong>Fall Detection</strong> using AI and Computer Vision techniques.",
+      p1: "I'm <strong>Abbos Aliboev</strong>, an <strong>AI Engineer at Top Core System</strong> in Cheongju, South Korea. I joined the <strong>AI &amp; Simulation Team</strong> in <strong>December 2026</strong> in a full-time, on-site role. I am also completing my degree at <strong>Chungbuk National University</strong>, majoring in <strong>Artificial Intelligence</strong>, with expected graduation in <strong>February 2027</strong>.",
+      p2: "My current work focuses on <strong>Computer Vision</strong>, building an <strong>internal AI platform</strong>, <strong>robot vision</strong>, and <strong>Vision-Language-Action (VLA) models</strong>. We are also beginning work with <strong>robotic arms</strong>. My broader interests include Deep Learning, Machine Learning, Smart Manufacturing, and Frontend Development.",
+      p3: "I began university in <strong>2023</strong>, joined the <strong>Data Analytics Lab (DaLab)</strong> as an undergraduate intern in <strong>2024</strong>, and officially specialized in <strong>Artificial Intelligence</strong> in <strong>2025</strong>. My completed work includes <strong>Fall Detection</strong> research and AI safety monitoring systems.",
     },
   },
   ko: {
     nav: { home: '홈', about: '소개', projects: '프로젝트', blog: '블로그' },
     footer: '© 2025 Abbos Aliboev. 모든 권리 보유.',
     home: {
-      intro: '저는 우즈베키스탄 출신으로 현재 충북대학교에서 소프트웨어학부 인공지능전공을 공부하고 있습니다. 주요 관심 분야는 AI, Deep Learning, Computer Vision, Smart Manufacturing 및 웹 개발입니다. 이 사이트는 제 프로젝트와 작업물을 소개하는 포트폴리오입니다.',
+      intro: "저는 우즈베키스탄 출신으로, 2026년 12월부터 한국의 Top Core System(탑코어시스템)에서 정규직 AI Engineer로 근무하고 있습니다. Computer Vision, 사내 AI 플랫폼, 로봇 비전, Vision-Language-Action(VLA) 모델 및 로봇 암을 중심으로 업무를 진행하고 있습니다. 충북대학교 소프트웨어학부 인공지능전공에 재학 중이며 2027년 2월 졸업 예정입니다.",
       education: '학력',
       experience: '경력',
       globalPrograms: '해외 교육 프로그램 및 대회',
@@ -70,16 +70,16 @@ export const translations = {
     },
     about: {
       title: '저에 대해',
-      p1: '저는 <strong>충북대학교</strong> <strong>소프트웨어학부 인공지능전공</strong>에 재학 중인 <strong>Aliboev Abbos</strong>입니다. <strong>2023년</strong>에 입학하여 <strong>2024년</strong>에 충북대학교 <strong>Data Analytics Lab (DaLab)</strong>에서 <strong>장학 인턴</strong>으로 선발되었습니다. <strong>2025년</strong>부터는 전공이 공식적으로 <strong>Artificial Intelligence</strong>로 변경되었습니다.',
-      p2: '주요 관심 분야는 <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing</strong> 및 <strong>Web Development (Frontend)</strong>입니다. 확장 가능하고 사용자 친화적인 지능형 시스템 구축을 즐깁니다.',
-      p3: 'AI 및 Computer Vision 기술을 활용한 <strong>Fall Detection</strong> 연구를 완료했습니다.',
+      p1: "저는 한국 청주의 <strong>Top Core System(탑코어시스템)에서 AI Engineer</strong>로 근무하는 <strong>Abbos Aliboev</strong>입니다. <strong>2026년 12월</strong>부터 <strong>AI &amp; 시뮬레이션팀</strong>에서 정규직으로 현장 근무하고 있습니다. <strong>충북대학교 소프트웨어학부 인공지능전공</strong>에 재학 중이며 <strong>2027년 2월 졸업 예정</strong>입니다.",
+      p2: "현재 <strong>Computer Vision</strong>을 중심으로 <strong>사내 AI 플랫폼 구축</strong>, <strong>로봇 비전</strong>, <strong>Vision-Language-Action(VLA) 모델</strong> 관련 업무를 수행하고 있습니다. <strong>로봇 암</strong>을 활용한 작업도 시작하고 있습니다. Deep Learning, Machine Learning, Smart Manufacturing 및 Frontend Development에도 관심이 있습니다.",
+      p3: "<strong>2023년</strong> 대학에 입학했고, <strong>2024년</strong>에 <strong>Data Analytics Lab(DaLab)</strong> 학부 인턴으로 합류했습니다. <strong>2025년</strong>부터 공식적으로 <strong>인공지능</strong>을 전공했습니다. <strong>Fall Detection</strong> 연구와 AI 안전 모니터링 시스템 개발을 완료했습니다.",
     },
   },
   ru: {
     nav: { home: 'Главная', about: 'Обо мне', projects: 'Проекты', blog: 'Блог' },
     footer: '© 2025 Abbos Aliboev. Все права защищены.',
     home: {
-      intro: 'Я из Узбекистана и в настоящее время изучаю Computer Science в Чхунбукском национальном университете в Южной Корее. Мои основные интересы: AI, Deep Learning, Computer Vision, Smart Manufacturing и веб-разработка. Этот сайт является моим портфолио для демонстрации проектов и работ.',
+      intro: "Я AI Engineer в Top Core System в Южной Корее, работаю на полной ставке с декабря 2026 года. Основные направления: Computer Vision, внутренняя AI-платформа, роботизированное зрение, модели Vision-Language-Action (VLA) и роботизированные манипуляторы. Я родом из Узбекистана, изучаю Artificial Intelligence в Чхунбукском национальном университете и планирую окончить его в феврале 2027 года.",
       education: 'Образование',
       experience: 'Опыт работы',
       globalPrograms: 'Международные программы и конкурсы',
@@ -108,16 +108,16 @@ export const translations = {
     },
     about: {
       title: 'Обо мне',
-      p1: 'Я <strong>Алибоев Аббос</strong>, студент по направлению <strong>Computer Science</strong> в <strong>Чхунбукском национальном университете</strong>. Начал учёбу в <strong>2023 году</strong>, а в <strong>2024 году</strong> был отобран в качестве <strong>стипендиата-стажёра</strong> в <strong>Data Analytics Lab (DaLab)</strong> при CBNU. С <strong>2025 года</strong> моя специализация официально: <strong>Artificial Intelligence</strong>.',
-      p2: 'Мои основные интересы: <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing</strong> и <strong>Web Development (Frontend)</strong>. Я люблю создавать интеллектуальные системы, которые одновременно масштабируемы и удобны для пользователя.',
-      p3: 'Завершил исследование по <strong>Fall Detection</strong> с использованием AI и Computer Vision.',
+      p1: "Я <strong>Аббос Алибоев</strong>, <strong>AI Engineer в Top Core System</strong> в Чхонджу, Южная Корея. С <strong>декабря 2026 года</strong> работаю на полной ставке в офисе в <strong>команде AI и симуляции</strong>. Также завершаю обучение по специальности <strong>Artificial Intelligence</strong> в <strong>Чхунбукском национальном университете</strong>; ожидаемый выпуск — <strong>февраль 2027 года</strong>.",
+      p2: "Сейчас занимаюсь <strong>Computer Vision</strong>, созданием <strong>внутренней AI-платформы</strong>, <strong>роботизированным зрением</strong> и <strong>моделями Vision-Language-Action (VLA)</strong>. Мы также начинаем работу с <strong>роботизированными манипуляторами</strong>. Среди других интересов: Deep Learning, Machine Learning, Smart Manufacturing и Frontend Development.",
+      p3: "Поступил в университет в <strong>2023 году</strong>, присоединился к <strong>Data Analytics Lab (DaLab)</strong> как студент-стажёр в <strong>2024 году</strong> и официально выбрал специализацию <strong>Artificial Intelligence</strong> в <strong>2025 году</strong>. Завершённые работы включают исследование <strong>Fall Detection</strong> и AI-системы мониторинга безопасности.",
     },
   },
   uz: {
     nav: { home: 'Bosh sahifa', about: 'Men haqimda', projects: 'Loyihalar', blog: 'Blog' },
     footer: "© 2025 Abbos Aliboev. Barcha huquqlar himoyalangan.",
     home: {
-      intro: "Men O'zbekistondan bo'lib, hozirda Janubiy Koreyaning Chungbuk Milliy Universitetida Computer Science bo'yicha o'qimoqdaman. Asosiy qiziqishlarim: AI, Deep Learning, Computer Vision, Smart Manufacturing va Web dasturlash. Ushbu sayt mening loyihalarim va ishlarimni namoyish etuvchi portfoliodir.",
+      intro: "Men O‘zbekistondanman. 2026-yil dekabrdan Janubiy Koreyadagi Top Core System kompaniyasida to‘liq stavkada AI Engineer bo‘lib ishlayapman. Asosiy yo‘nalishlarim: Computer Vision, ichki AI platforma, robot vision, Vision-Language-Action (VLA) modellari va robot qo‘llari. Chungbuk Milliy Universitetida Artificial Intelligence yo‘nalishida o‘qiyman va 2027-yil fevralda bitirishni rejalashtirganman.",
       education: "Ta'lim",
       experience: 'Tajriba',
       globalPrograms: 'Xalqaro dasturlar va musobaqalar',
@@ -146,9 +146,9 @@ export const translations = {
     },
     about: {
       title: 'Men haqimda',
-      p1: "Men <strong>Aliboev Abbos</strong>, <strong>Chungbuk Milliy Universiteti</strong>ning <strong>Computer Science</strong> talabasiman. <strong>2023-yilda</strong> o'qishni boshladim va <strong>2024-yilda</strong> CBNU'dagi <strong>Data Analytics Lab (DaLab)</strong>da <strong>stipendiyali stajiyor</strong> sifatida tanlandim. <strong>2025-yildan</strong> boshlab ixtisosligim rasman <strong>Artificial Intelligence</strong>ga o'zgartirildi.",
-      p2: "Asosiy qiziqishlarim: <strong>AI, Computer Vision, Object Detection, Deep Learning, Machine Learning, Smart Manufacturing</strong> va <strong>Web Development (Frontend)</strong>. Men kengaytiriladigan va foydalanuvchilar uchun qulay aqlli tizimlar qurishni yaxshi ko'raman.",
-      p3: "AI va Computer Vision texnikalaridan foydalangan holda <strong>Fall Detection</strong> bo'yicha tadqiqotni yakunladim.",
+      p1: "Men <strong>Abbos Aliboev</strong>, Janubiy Koreyaning Cheongju shahridagi <strong>Top Core System kompaniyasida AI Engineer</strong> bo‘lib ishlayman. <strong>2026-yil dekabr</strong> oyidan <strong>AI va simulyatsiya jamoasi</strong>da to‘liq stavkada, ofisda ishlashni boshladim. Shuningdek, <strong>Chungbuk Milliy Universiteti</strong>da <strong>Artificial Intelligence</strong> yo‘nalishida o‘qishni yakunlayapman. <strong>2027-yil fevralda bitirishim kutilmoqda</strong>.",
+      p2: "Hozirgi ishlarim <strong>Computer Vision</strong>, <strong>ichki AI platformani yaratish</strong>, <strong>robot vision</strong> va <strong>Vision-Language-Action (VLA) modellari</strong>ga qaratilgan. <strong>Robot qo‘llari</strong> bilan ishlashni ham boshlayapmiz. Deep Learning, Machine Learning, Smart Manufacturing va Frontend Development ham qiziqishlarim qatoriga kiradi.",
+      p3: "<strong>2023-yilda</strong> universitetga o‘qishga kirdim, <strong>2024-yilda Data Analytics Lab (DaLab)</strong>da talaba-stajiyor sifatida ish boshladim va <strong>2025-yildan Artificial Intelligence</strong> ixtisosligida o‘qiyman. Yakunlangan ishlarim orasida <strong>Fall Detection</strong> tadqiqoti va AI xavfsizlik monitoring tizimlari bor.",
     },
   },
 };

@@ -341,7 +341,7 @@ export const personalProjects = [
 export const educationData = [
   {
     title: 'Chungbuk National University',
-    date: 'Mar 2023 - Present (South Korea, Cheongju)',
+    date: {"en": "Mar 2023 - Feb 2027 (expected) · Cheongju, South Korea", "ko": "2023년 3월 - 2027년 2월 졸업 예정 · 대한민국 청주", "ru": "Март 2023 - февраль 2027 (ожидаемый выпуск) · Чхонджу, Южная Корея", "uz": "2023-yil mart - 2027-yil fevral (kutilayotgan bitiruv) · Cheongju, Janubiy Koreya"},
     note: {
       en: 'B.S. in Computer Science<br/>Major in <strong>Artificial Intelligence</strong> (from Mar 2025)<br/><a href="https://www.cbnu.ac.kr/eng/" target="_blank" rel="noreferrer">cbnu.ac.kr</a>',
       ko: 'Computer Science 학사<br/><strong>Artificial Intelligence</strong> 전공 (2025년 3월부터)<br/><a href="https://www.cbnu.ac.kr/eng/" target="_blank" rel="noreferrer">cbnu.ac.kr</a>',
@@ -382,6 +382,22 @@ export const educationData = [
 ];
 
 export const experienceData = [
+  {
+    "title": "AI Engineer",
+    "org": "Top Core System (Cheongju, South Korea)",
+    "date": {
+      "en": "Dec 2026 - Present",
+      "ko": "2026년 12월 - 현재",
+      "ru": "Декабрь 2026 - настоящее время",
+      "uz": "2026-yil dekabr - hozirgacha"
+    },
+    "note": {
+      "en": "Full-time, on-site in the AI &amp; Simulation Team. Primarily working on Computer Vision, building an internal AI platform, robot vision, and Vision-Language-Action (VLA) models. Beginning work with robotic arms.<br/><a href=\"https://www.topcore.co.kr\" target=\"_blank\" rel=\"noreferrer\">topcore.co.kr</a>",
+      "ko": "AI &amp; 시뮬레이션팀에서 정규직으로 현장 근무하고 있습니다. Computer Vision을 중심으로 사내 AI 플랫폼 구축, 로봇 비전 및 Vision-Language-Action(VLA) 모델 관련 업무를 수행하며, 로봇 암을 활용한 작업도 시작하고 있습니다.<br/><a href=\"https://www.topcore.co.kr\" target=\"_blank\" rel=\"noreferrer\">topcore.co.kr</a>",
+      "ru": "Полная занятость, работа в офисе в команде AI и симуляции. Основные направления: Computer Vision, создание внутренней AI-платформы, роботизированное зрение и модели Vision-Language-Action (VLA). Начинаем работу с роботизированными манипуляторами.<br/><a href=\"https://www.topcore.co.kr\" target=\"_blank\" rel=\"noreferrer\">topcore.co.kr</a>",
+      "uz": "AI va simulyatsiya jamoasida to‘liq stavkada, ofisda ishlayman. Asosiy ishlarim: Computer Vision, ichki AI platformani yaratish, robot vision va Vision-Language-Action (VLA) modellari. Robot qo‘llari bilan ishlashni ham boshlayapmiz.<br/><a href=\"https://www.topcore.co.kr\" target=\"_blank\" rel=\"noreferrer\">topcore.co.kr</a>"
+    }
+  },
   {
     title: 'Undergraduate Intern - Data Analytics Lab (DaLab)',
     org: 'Chungbuk National University (Cheongju, South Korea)',

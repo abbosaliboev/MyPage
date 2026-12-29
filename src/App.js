@@ -108,7 +108,7 @@ function AppInner() {
           </div>
           <p className="mb-0">{t.footer}</p>
           <p className="mb-0" style={{ fontSize: '0.7rem', opacity: 0.3, marginTop: '4px' }}>
-            Last updated: December 27, 2026
+            Last updated: December 30, 2026
           </p>
         </Container>
       </footer>
