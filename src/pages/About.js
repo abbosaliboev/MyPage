@@ -1,5 +1,6 @@
 import { Container, Row, Col } from 'react-bootstrap';
 import PortfolioImage from '../components/PortfolioImage';
+import FocusTags from '../components/FocusTags';
 import ProfileImg from '../assets/optimized/my-photo.webp';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -8,6 +9,7 @@ const About = () => {
 
   return (
     <Container className="my-5" id="about">
+      <p className="section-eyebrow">{t.focus.eyebrow}</p>
       <h2 className="mb-4">{t.about.title}</h2>
       <Row className="mb-5 align-items-center">
         <Col md={4}>
@@ -21,6 +23,7 @@ const About = () => {
           />
         </Col>
         <Col md={8}>
+          <FocusTags />
           <p dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
           <p dangerouslySetInnerHTML={{ __html: t.about.p2 }} />
           <p dangerouslySetInnerHTML={{ __html: t.about.p3 }} />

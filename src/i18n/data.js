@@ -222,7 +222,7 @@ export const teamProjects = [
     },
     description: {
       en: "Edge AI-based real-time fall detection and alert system for elderly people living alone, built as Team Leader and AI Engineer of a 4-person team for an international program spanning Chungbuk National University and Toulouse, France (EKC 2026 & ICCAS 2026, July 6-26, 2026). Combined a Deep Learning fall classifier (YOLO11n-pose + ST-GCN) with a Kinematics-based verification filter (Butterworth-filtered hip velocity/acceleration) to resolve gray-zone cases, reaching 99.2% accuracy (Fall F1 0.972) on the full Up-Fall dataset and 98.0% accuracy (Fall F1 0.932) on a 6x-smaller dataset. This shows the kinematic filter helps most exactly where elderly fall data is scarcest. On a detected fall, a Whisper Response Service (TTS/STT) asks the person to confirm by voice ('Contact' / 'No'), auto-alerting a guardian via SMS/app within 15 seconds if there's no response. Deployed on a Jetson Orin NX edge device with a FastAPI backend and the MobiCare mobile app (live status, fall history/reports, event clips, Safe Zone marking). Presented a paper at ICCAS 2026 and a poster at EKC 2026, and won the Silver Award at the 5th International Collegiate Challenge for AI-Assisted Society (ICCAS 2026).",
-      ko: "독거 노인을 위한 엣지 AI 기반 실시간 낙상 감지 및 알림 시스템으로, 충북대학교와 프랑스 툴루즈(EKC 2026 & ICCAS 2026, 2026년 7월 6일~26일)를 아우르는 국제 프로그램에서 4인 팀의 팀장이자 AI 엔지니어로 개발했습니다. 딥러닝 낙상 분류 모델(YOLO11n-pose + ST-GCN)과 Kinematics 기반 검증 필터(Butterworth 필터링된 골반 속도·가속도)를 결합해 Gray-zone 케이스를 판별했으며, Up-Fall 전체 데이터셋에서 99.2% 정확도(Fall F1 0.972), 6배 작은 데이터셋에서도 98.0% 정확도(Fall F1 0.932)를 달성해 Kinematic Filter가 노인 낙상 데이터가 가장 부족한 상황에서 가장 큰 효과를 낸다는 것을 확인했습니다. 낙상이 감지되면 Whisper Response Service(TTS/STT)가 음성으로 확인(\"Contact\"/\"No\")을 요청하고, 15초 내 응답이 없으면 SMS·앱으로 보호자에게 자동 알림을 보냅니다. Jetson Orin NX 엣지 디바이스, FastAPI 백엔드, MobiCare 모바일 앱(실시간 상태, 낙상 이력·리포트, 이벤트 클립, Safe Zone 설정)으로 구성했습니다. ICCAS 2026에서 논문을, EKC 2026에서 포스터를 발표했으며 제5회 International Collegiate Challenge for AI-Assisted Society(ICCAS 2026)에서 은상를 수상했습니다.",
+      ko: "독거 노인을 위한 엣지 AI 기반 실시간 낙상 감지 및 알림 시스템으로, 충북대학교와 프랑스 툴루즈(EKC 2026 & ICCAS 2026, 2026년 7월 6일~26일)를 아우르는 국제 프로그램에서 4인 팀의 팀장이자 AI 엔지니어로 개발했습니다. 딥러닝 낙상 분류 모델(YOLO11n-pose + ST-GCN)과 Kinematics 기반 검증 필터(Butterworth 필터링된 골반 속도·가속도)를 결합해 Gray-zone 케이스를 판별했으며, Up-Fall 전체 데이터셋에서 99.2% 정확도(Fall F1 0.972), 6배 작은 데이터셋에서도 98.0% 정확도(Fall F1 0.932)를 달성해 Kinematic Filter가 노인 낙상 데이터가 가장 부족한 상황에서 가장 큰 효과를 낸다는 것을 확인했습니다. 낙상이 감지되면 Whisper Response Service(TTS/STT)가 음성으로 확인(\"Contact\"/\"No\")을 요청하고, 15초 내 응답이 없으면 SMS·앱으로 보호자에게 자동 알림을 보냅니다. Jetson Orin NX 엣지 디바이스, FastAPI 백엔드, MobiCare 모바일 앱(실시간 상태, 낙상 이력·리포트, 이벤트 클립, Safe Zone 설정)으로 구성했습니다. ICCAS 2026에서 논문을, EKC 2026에서 포스터를 발표했으며 제5회 International Collegiate Challenge for AI-Assisted Society(ICCAS 2026)에서 은상을 수상했습니다.",
       ru: 'Система обнаружения падений и оповещения на основе Edge AI в реальном времени для пожилых людей, живущих одни, разработанная в роли Team Leader и AI Engineer 4-человек команды для международной программы между Университетом Чхунбук и Тулузой, Франция (EKC 2026 и ICCAS 2026, 6-26 июля 2026). Объединил классификатор падений на Deep Learning (YOLO11n-pose + ST-GCN) с фильтром верификации на основе кинематики (скорость/ускорение бедра с фильтром Баттерворта) для разрешения пограничных случаев (gray-zone), достигнув точности 99,2% (Fall F1 0,972) на полном датасете Up-Fall и 98,0% (Fall F1 0,932) на датасете в 6 раз меньше. Это показывает, что кинематический фильтр даёт наибольшую пользу именно там, где данных о падениях пожилых людей меньше всего. При обнаружении падения Whisper Response Service (TTS/STT) голосом просит подтверждения («Contact» / «No»), автоматически оповещая опекуна по SMS/приложению в течение 15 секунд при отсутствии ответа. Развёрнуто на Edge-устройстве Jetson Orin NX с backend на FastAPI и мобильным приложением MobiCare (статус в реальном времени, история падений/отчёты, видеоклипы событий, зоны безопасности). Представлен доклад на ICCAS 2026 и постер на EKC 2026, команда получила Silver Award на 5-м International Collegiate Challenge for AI-Assisted Society (ICCAS 2026).',
       uz: "Yolg'iz yashovchi keksa insonlar uchun Edge AI asosidagi real-time yiqilishni aniqlash va ogohlantirish tizimi, Chungbuk Milliy Universiteti va Fransiyaning Tuluza shahrini (EKC 2026 & ICCAS 2026, 2026-yil 6-26-iyul) qamrab olgan xalqaro dastur doirasida 4 kishilik jamoaning Team Leader va AI Engineer sifatida ishlab chiqildi. Deep Learning yiqilish klassifikatori (YOLO11n-pose + ST-GCN) Kinematika asosidagi tekshiruv filtri (Butterworth filtrlangan son bo'g'imi tezligi/tezlanishi) bilan birlashtirilib, gray-zone holatlarni aniqlashda ishlatildi; Up-Fall to'liq datasetida 99.2% aniqlik (Fall F1 0.972), 6 marta kichikroq datasetda esa 98.0% aniqlik (Fall F1 0.932)ga erishildi. Bu Kinematic Filter aynan keksalar yiqilishi ma'lumotlari eng kam bo'lgan holatlarda eng katta foyda berishini ko'rsatadi. Yiqilish aniqlanganda Whisper Response Service (TTS/STT) ovoz orqali tasdiqlashni so'raydi (\"Contact\"/\"No\"), 15 soniya ichida javob bo'lmasa SMS/ilova orqali vasiyga avtomatik xabar yuboradi. Jetson Orin NX edge qurilmasi, FastAPI backend va MobiCare mobil ilovasi (real-time holat, yiqilish tarixi/hisobotlar, hodisa videoklipi, Safe Zone belgilash) orqali joylashtirildi. ICCAS 2026'da maqola, EKC 2026'da poster taqdim etildi va 5-International Collegiate Challenge for AI-Assisted Society (ICCAS 2026)da Silver Award qo'lga kiritildi.",
     },
@@ -236,7 +236,7 @@ export const teamProjects = [
   "title": { en: "Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns", ko: "Battery Detective: 머신러닝 기반 리튬이온 배터리 상태 및 사용 패턴 진단" },
   "description": {
     "en": "Won the Silver Award with Kim Junhong and Kim Jingu for \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" at CEDC 2026 in Jeju, South Korea. My third international competition, featuring poster and slide presentations.",
-    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: 머신러닝-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\"로 은상를 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
+    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: 머신러닝 기반 리튬이온 배터리 상태 및 사용 패턴 진단\"로 은상을 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
     "ru": "Получил Silver Award вместе с Kim Junhong и Kim Jingu за «Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns» на CEDC 2026 на Чеджу, Южная Корея. Это мой третий международный конкурс; команда представила постер и презентацию со слайдами.",
     "uz": "Janubiy Koreyaning Jeju orolida o‘tkazilgan CEDC 2026 musobaqasida Kim Junhong va Kim Jingu bilan \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" loyihasi uchun Silver Award oldik. Bu mening uchinchi xalqaro musobaqam bo‘lib, jamoamiz poster va slaydli taqdimot o‘tkazdi."
   },
@@ -424,18 +424,38 @@ export const experienceData = [
 
 export const globalProgramsText = [
 {
+    id: "cedc-2026",
+    event: "CEDC 2026",
+    project: "Battery Detective",
+    awardTier: "silver",
+    countryCode: "KR",
+    country: {"en":"South Korea","ko":"대한민국","ru":"Южная Корея","uz":"Janubiy Koreya"},
+    city: {"en":"Jeju","ko":"제주","ru":"Чеджу","uz":"Jeju"},
+    members: ["Abbos Aliboev","Kim Junhong","Kim Jingu"],
+    presentation: {"en":"Poster and slide presentations","ko":"포스터 및 슬라이드 발표","ru":"Постер и презентация со слайдами","uz":"Poster va slaydli taqdimot"},
+    summary: {"en":"Machine-learning-based diagnosis of lithium-ion battery health and usage patterns. Our team received the Silver Award at CEDC 2026 in Jeju.","ko":"리튬이온 배터리의 상태와 사용 패턴을 머신러닝으로 진단하는 프로젝트입니다. 제주에서 열린 CEDC 2026에서 은상을 수상했습니다.","ru":"Диагностика состояния и сценариев использования литийионных аккумуляторов с помощью машинного обучения. Команда получила серебряную награду CEDC 2026 на Чеджу.","uz":"Litiy-ion batareyalar holati va foydalanish usullarini Machine Learning yordamida tahlil qilish loyihasi. Jejudagi CEDC 2026 musobaqasida kumush mukofot oldik."},
   "title": { en: "CEDC 2026: Creative Engineering Design Competition", ko: "CEDC 2026 국제 창의적 공학설계 경진대회" },
   "location": { en: "Jeju, South Korea", ko: "대한민국 제주" },
   "date": {"en": "Dec 2026", "ko": "2026.12", "ru": "Dec 2026", "uz": "Dec 2026"},
   "award": { en: "Silver Award", ko: "은상" },
   "description": {
     "en": "Won the Silver Award with Kim Junhong and Kim Jingu for \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" at CEDC 2026 in Jeju, South Korea. My third international competition, featuring poster and slide presentations.",
-    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: 머신러닝-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\"로 은상를 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
+    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: 머신러닝 기반 리튬이온 배터리 상태 및 사용 패턴 진단\"로 은상을 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
     "ru": "Получил Silver Award вместе с Kim Junhong и Kim Jingu за «Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns» на CEDC 2026 на Чеджу, Южная Корея. Это мой третий международный конкурс; команда представила постер и презентацию со слайдами.",
     "uz": "Janubiy Koreyaning Jeju orolida o‘tkazilgan CEDC 2026 musobaqasida Kim Junhong va Kim Jingu bilan \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" loyihasi uchun Silver Award oldik. Bu mening uchinchi xalqaro musobaqam bo‘lib, jamoamiz poster va slaydli taqdimot o‘tkazdi."
   }
 },
   {
+    id: "iccas-2026",
+    event: "ICCAS / EKC 2026",
+    project: "MobiCare",
+    awardTier: "silver",
+    countryCode: "FR",
+    country: {"en":"France","ko":"프랑스","ru":"Франция","uz":"Fransiya"},
+    city: {"en":"Toulouse","ko":"툴루즈","ru":"Тулуза","uz":"Tuluza"},
+    members: ["Abbos Aliboev","Damin Kim","Jonghyuk Park","Seongwoo Cho"],
+    presentation: {"en":"Paper presentation · ICCAS / Poster presentation · EKC","ko":"ICCAS 논문 발표 · EKC 포스터 발표","ru":"Доклад на ICCAS · постер на EKC","uz":"ICCAS’da maqola · EKC’da poster taqdimoti"},
+    summary: {"en":"Led a four-person team developing an edge AI fall-detection and alert system for older adults living alone. Awarded Silver at ICCAS 2026, with a poster presented at EKC in Toulouse.","ko":"독거 어르신을 위한 엣지 AI 낙상 감지·알림 시스템을 개발한 4인 팀의 팀장을 맡았습니다. ICCAS 2026에서 은상을 수상하고, 툴루즈에서 열린 EKC에서 포스터를 발표했습니다.","ru":"Руководил командой из четырёх человек, разработавшей edge AI-систему обнаружения падений и оповещения для одиноко проживающих пожилых людей. Серебряная награда ICCAS 2026 и постер на EKC в Тулузе.","uz":"Yolg‘iz yashovchi keksalar uchun Edge AI yiqilishni aniqlash va ogohlantirish tizimini yaratgan 4 kishilik jamoaga rahbarlik qildim. ICCAS 2026’da kumush mukofot oldik va Tuluzadagi EKC’da poster taqdim etdik."},
     title: {
       en: 'ICCAS 2026 (International Collegiate Challenge for AI-Assisted Society) & EKC 2026 (Europe-Korea Conference on Science and Technology)',
       ko: 'ICCAS 2026(국제 대학생 AI 챌린지) & EKC 2026(유럽-한국 과학기술학술대회)',
@@ -448,13 +468,23 @@ export const globalProgramsText = [
     award: { en: "Silver Award", ko: "은상" },
     description: {
       en: "Selected to represent Chungbuk National University at ICCAS 2026 (International Collegiate Challenge for AI-Assisted Society) and EKC 2026 (Europe-Korea Conference on Science and Technology) in Toulouse, France: a competitive three-week program combining conference, team project, research, and poster presentation tracks. Served as Team Leader (a role that fit naturally since the project topic closely overlapped with my own fall-detection research) on a 4-person team that built MobiCare, an Edge AI real-time fall-detection and alert system combining Deep Learning (YOLO11n-pose + ST-GCN) with a kinematics-based verification filter. The team presented a paper at ICCAS 2026 and a poster at EKC 2026, and won the Silver Award at the 5th International Collegiate Challenge for AI-Assisted Society (ICCAS 2026).",
-      ko: "충북대학교 대표로 프랑스 툴루즈에서 열린 ICCAS 2026(국제 대학생 AI 챌린지, International Collegiate Challenge for AI-Assisted Society)과 EKC 2026(유럽-한국 과학기술학술대회, Europe-Korea Conference on Science and Technology)에 선발되어 참가했습니다. 3주간 진행된 이 경쟁형 프로그램은 학회, 팀 프로젝트, 연구, 포스터 발표 트랙으로 구성되었습니다. 프로젝트 주제가 제 낙상 감지 연구와 밀접하게 맞닿아 있어 자연스럽게 4인 팀의 팀장를 맡았고, 팀은 딥러닝(YOLO11n-pose + ST-GCN)과 Kinematics 기반 검증 필터를 결합한 엣지 AI 실시간 낙상 감지·알림 시스템 MobiCare를 개발했습니다. 팀은 ICCAS 2026에서 논문을, EKC 2026에서 포스터를 발표했으며 제5회 International Collegiate Challenge for AI-Assisted Society(ICCAS 2026)에서 은상를 수상했습니다.",
+      ko: "충북대학교 대표로 프랑스 툴루즈에서 열린 ICCAS 2026(국제 대학생 AI 챌린지, International Collegiate Challenge for AI-Assisted Society)과 EKC 2026(유럽-한국 과학기술학술대회, Europe-Korea Conference on Science and Technology)에 선발되어 참가했습니다. 3주간 진행된 이 경쟁형 프로그램은 학회, 팀 프로젝트, 연구, 포스터 발표 트랙으로 구성되었습니다. 프로젝트 주제가 제 낙상 감지 연구와 밀접하게 맞닿아 있어 자연스럽게 4인 팀의 팀장을 맡았고, 팀은 딥러닝(YOLO11n-pose + ST-GCN)과 Kinematics 기반 검증 필터를 결합한 엣지 AI 실시간 낙상 감지·알림 시스템 MobiCare를 개발했습니다. 팀은 ICCAS 2026에서 논문을, EKC 2026에서 포스터를 발표했으며 제5회 International Collegiate Challenge for AI-Assisted Society(ICCAS 2026)에서 은상을 수상했습니다.",
       ru: 'Был отобран представлять Чхунбукский национальный университет на ICCAS 2026 (International Collegiate Challenge for AI-Assisted Society: международный конкурс по AI среди студентов) и EKC 2026 (Europe-Korea Conference on Science and Technology: европейско-корейская научно-техническая конференция) в Тулузе, Франция: конкурсная трёхнедельная программа, включающая конференцию, командный проект, исследование и постерную презентацию. Стал Team Leader команды из 4 человек (эта роль естественно возникла благодаря тесной связи темы проекта с моими собственными исследованиями по обнаружению падений); команда разработала MobiCare: систему обнаружения падений и оповещения на Edge AI в реальном времени, сочетающую Deep Learning (YOLO11n-pose + ST-GCN) с фильтром верификации на основе кинематики. Команда представила доклад на ICCAS 2026 и постер на EKC 2026 и получила Silver Award на 5-м International Collegiate Challenge for AI-Assisted Society (ICCAS 2026).',
       uz: "Fransiyaning Tuluza shahrida o'tkazilgan ICCAS 2026 (International Collegiate Challenge for AI-Assisted Society: AI bo'yicha xalqaro talabalar musobaqasi) va EKC 2026 (Europe-Korea Conference on Science and Technology: Yevropa-Koreya fan va texnologiya konferensiyasi)da Chungbuk Milliy Universitetini vakillik qilish uchun tanlab olindim. Uch haftalik ushbu musobaqa-dastur konferensiya, jamoaviy loyiha, tadqiqot va poster taqdimoti bosqichlarini o'z ichiga oldi. Loyiha mavzusi mening yiqilishni aniqlash bo'yicha tadqiqotimga yaqin bo'lgani uchun tabiiy ravishda 4 kishilik jamoaning Team Leaderi bo'ldim; jamoa Deep Learning (YOLO11n-pose + ST-GCN) va kinematika asosidagi tekshiruv filtrini birlashtirgan Edge AI real-time yiqilishni aniqlash va ogohlantirish tizimi MobiCare'ni yaratdi. Jamoa ICCAS 2026'da maqola va EKC 2026'da poster taqdim etdi va 5-International Collegiate Challenge for AI-Assisted Society (ICCAS 2026)da Silver Award qo'lga kiritdi.",
     },
     link: 'https://github.com/abbosaliboev/ICCAS_2026',
   },
   {
+    id: "spied-2025",
+    event: "SP!ED 2025",
+    project: "AI Smart Crosswalk",
+    awardTier: "gold",
+    countryCode: "CN",
+    country: {"en":"China","ko":"중국","ru":"Китай","uz":"Xitoy"},
+    city: {"en":"Zhenjiang","ko":"전장","ru":"Чжэньцзян","uz":"Chjenszyan"},
+    teamName: "One Asia",
+    teamDescription: {"en":"Multinational engineering design team","ko":"다국적 공학설계팀","ru":"Многонациональная инженерная команда","uz":"Xalqaro muhandislik dizayn jamoasi"},
+    summary: {"en":"Led the multinational One Asia team in designing an AI smart crosswalk and collecting real-world data in Zhenjiang. The project received the Gold Award at SP!ED 2025.","ko":"다국적 One Asia 팀의 팀장으로 AI 스마트 횡단보도를 설계하고 전장에서 실환경 데이터를 수집했습니다. SP!ED 2025에서 금상을 수상했습니다.","ru":"Руководил многонациональной командой One Asia, разработавшей AI-пешеходный переход и собравшей полевые данные в Чжэньцзяне. Проект получил золотую награду SP!ED 2025.","uz":"One Asia xalqaro jamoasiga rahbarlik qilib, AI Smart Crosswalk tizimini loyihalashtirdik va Chjenszyanda haqiqiy ma’lumot to‘pladik. SP!ED 2025’da oltin mukofotni qo‘lga kiritdik."},
     title: {
       en: 'SP!ED 2025: Summer Program for Innovative Engineering Design',
       ko: 'SP!ED 2025: 혁신 공학 설계 여름 프로그램',
@@ -467,7 +497,7 @@ export const globalProgramsText = [
     award: { en: "Gold Award", ko: "금상" },
     description: {
       en: 'Selected for the 13th Summer Program for Innovative Engineering Design (SP!ED 2025), a competitive multinational South Korea-China-Japan engineering design program held in Zhenjiang, China. Served as Team Leader of the multinational team "One Asia", which designed an AI Smart Crosswalk system, collected real-world data on-site, and won the Gold Award.',
-      ko: "중국 전장(Zhenjiang)에서 열린 한·중·일 다국적 경쟁형 공학 설계 프로그램인 제13회 SP!ED 2025에 선발되었습니다. 다국적 팀 \"One Asia\"의 팀장를 맡았으며, 팀은 AI Smart Crosswalk 시스템을 설계하고 현지에서 실환경 데이터를 수집해 금상를 수상하였습니다.",
+      ko: "중국 전장(Zhenjiang)에서 열린 한·중·일 다국적 경쟁형 공학 설계 프로그램인 제13회 SP!ED 2025에 선발되었습니다. 다국적 팀 \"One Asia\"의 팀장을 맡았으며, 팀은 AI Smart Crosswalk 시스템을 설계하고 현지에서 실환경 데이터를 수집해 금상을 수상하였습니다.",
       ru: 'Отобран для участия в 13-й летней программе инновационного инженерного проектирования (SP!ED 2025), конкурсной многонациональной программе Корея-Китай-Япония, прошедшей в Чжэньцзяне, Китай. Был Team Leader многонациональной команды "One Asia", которая разработала систему AI Smart Crosswalk, собрала данные в реальных условиях на месте и завоевала Gold Award.',
       uz: "Xitoyning Chjenszyan (Zhenjiang) shahrida o'tkazilgan Koreya-Xitoy-Yaponiya ko'pmillatli musobaqa-dasturi bo'lgan 13-SP!ED 2025 muhandislik dizayni yozgi dasturiga tanlab olindim. Ko'pmillatli \"One Asia\" jamoasining Team Leaderi bo'ldim; jamoa AI Smart Crosswalk tizimini loyihalashtirdi, joyida haqiqiy ma'lumot to'pladi va Gold Award'ni qo'lga kiritdi.",
     },
@@ -651,17 +681,23 @@ export const certificatesText = [
 
 export const honorsText = [
 {
+    location: {"en":"Jeju, South Korea","ko":"대한민국 제주","ru":"Чеджу, Южная Корея","uz":"Jeju, Janubiy Koreya"},
+    awardTier: "silver",
+    award: {"en":"Silver Award","ko":"은상","ru":"Серебряная награда","uz":"Kumush mukofot"},
   "title": { en: "Silver Award: Battery Detective (CEDC 2026)", ko: "CEDC 2026 은상 · Battery Detective" },
   "org": { en: "Creative Engineering Design Competition (CEDC 2026), iRE-Asia Consortium", ko: "국제 창의적 공학설계 경진대회(CEDC 2026) · iRE-Asia 컨소시엄" },
   "date": {"en": "Dec 22, 2026", "ko": "2026.12.22", "ru": "Dec 22, 2026", "uz": "Dec 22, 2026"},
   "note": {
     "en": "Won the Silver Award with Kim Junhong and Kim Jingu for \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" at CEDC 2026 in Jeju, South Korea. My third international competition, featuring poster and slide presentations.",
-    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: 머신러닝-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\"로 은상를 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
+    "ko": "제주에서 열린 CEDC 2026에서 Kim Junhong, Kim Jingu와 함께 \"Battery Detective: 머신러닝 기반 리튬이온 배터리 상태 및 사용 패턴 진단\"로 은상을 수상했습니다. 세 번째 국제대회 참가로, 포스터 및 슬라이드 발표를 진행했습니다.",
     "ru": "Получил Silver Award вместе с Kim Junhong и Kim Jingu за «Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns» на CEDC 2026 на Чеджу, Южная Корея. Это мой третий международный конкурс; команда представила постер и презентацию со слайдами.",
     "uz": "Janubiy Koreyaning Jeju orolida o‘tkazilgan CEDC 2026 musobaqasida Kim Junhong va Kim Jingu bilan \"Battery Detective: Machine Learning-Based Diagnosis of Lithium-ion Battery Health and Usage Patterns\" loyihasi uchun Silver Award oldik. Bu mening uchinchi xalqaro musobaqam bo‘lib, jamoamiz poster va slaydli taqdimot o‘tkazdi."
   }
 },
 {
+    location: {"en":"Seoul, South Korea","ko":"대한민국 서울","ru":"Сеул, Южная Корея","uz":"Seul, Janubiy Koreya"},
+    awardTier: "recognition",
+    award: {"en":"Encouragement Award · KRW 1,000,000","ko":"장려상 · 상금 100만 원","ru":"Поощрительная награда · 1 000 000 KRW","uz":"Rag‘batlantiruvchi mukofot · 1 000 000 KRW"},
   "title": { en: "OASIS-6 & 2026 Global Startup Challenge: OreumAI", ko: "OASIS-6 수료 및 2026 외국인 창업대전 장려상 · OreumAI" },
   "org": { en: "KMAC Global Start-up Immigration Center · OASIS-6", ko: "KMAC 글로벌창업이민센터 · OASIS-6" },
   "date": {"en": "Dec 7, 2026", "ko": "2026.12.07", "ru": "Dec 7, 2026", "uz": "Dec 7, 2026"},
@@ -673,6 +709,10 @@ export const honorsText = [
   }
 },
 {
+    location: {"en":"Cheongju, South Korea","ko":"대한민국 청주","ru":"Чхонджу, Южная Корея","uz":"Cheongju, Janubiy Koreya"},
+    members: ["Abbos Aliboev","전설민","윤하민"],
+    awardTier: "excellence",
+    award: {"en":"Top Excellence Award","ko":"최우수상","ru":"Награда за выдающиеся достижения","uz":"Eng yuqori mukofot (최우수상)"},
   "title": { en: "Top Excellence Award: Cool eye (2026 Capstone Design Competition)", ko: "2026 캡스톤디자인 경진대회 최우수상 · Cool eye" },
   "org": { en: "Chungbuk National University, College of Electrical and Computer Engineering", ko: "충북대학교 전자정보대학" },
   "date": {"en": "Nov 24, 2026", "ko": "2026.11.24", "ru": "Nov 24, 2026", "uz": "Nov 24, 2026"},
@@ -684,12 +724,15 @@ export const honorsText = [
   }
 },
   {
+    location: {"en":"Toulouse, France","ko":"프랑스 툴루즈","ru":"Тулуза, Франция","uz":"Tuluza, Fransiya"},
+    awardTier: "silver",
+    award: {"en":"Silver Award","ko":"은상","ru":"Серебряная награда","uz":"Kumush mukofot"},
     title: { en: "Silver Award: MobiCare (ICCAS 2026)", ko: "ICCAS 2026 은상 · MobiCare" },
     org: { en: "International Collegiate Challenge for AI-Assisted Society (ICCAS 2026), Euro-Korean Women Scientists and Engineers Association", ko: "국제 대학생 AI 챌린지(ICCAS 2026) · 유럽한인여성과학기술자협회" },
     date: {"en": "Jul 25, 2026", "ko": "2026.07.25", "ru": "Jul 25, 2026", "uz": "Jul 25, 2026"},
     note: {
       en: 'Won the Silver Award at ICCAS 2026 in Toulouse, France, for the paper "Edge AI-Based Real-Time Fall Detection and Alert System for Elderly People Living Alone," co-authored with Damin Kim, Jonghyuk Park, and Seongwoo Cho.',
-      ko: "프랑스 툴루즈에서 열린 ICCAS 2026에서 \"Edge AI-Based Real-Time 낙상 감지 and Alert System for Elderly People Living Alone\" 논문으로 은상를 수상하였습니다. (공동 저자: Damin Kim, Jonghyuk Park, Seongwoo Cho)",
+      ko: "프랑스 툴루즈에서 열린 ICCAS 2026에서 \"Edge AI-Based Real-Time 낙상 감지 and Alert System for Elderly People Living Alone\" 논문으로 은상을 수상하였습니다. (공동 저자: Damin Kim, Jonghyuk Park, Seongwoo Cho)",
       ru: 'Получил Silver Award на ICCAS 2026 в Тулузе, Франция, за статью "Edge AI-Based Real-Time Fall Detection and Alert System for Elderly People Living Alone", написанную в соавторстве с Damin Kim, Jonghyuk Park и Seongwoo Cho.',
       uz: 'Fransiyaning Tuluza shahrida o\'tkazilgan ICCAS 2026\'da "Edge AI-Based Real-Time Fall Detection and Alert System for Elderly People Living Alone" maqolasi uchun Silver Award qo\'lga kiritdim (hammuallif: Damin Kim, Jonghyuk Park, Seongwoo Cho).',
     },
@@ -706,12 +749,15 @@ export const honorsText = [
     },
   },
   {
+    location: {"en":"Zhenjiang, China","ko":"중국 전장","ru":"Чжэньцзян, Китай","uz":"Chjenszyan, Xitoy"},
+    awardTier: "gold",
+    award: {"en":"Gold Award","ko":"금상","ru":"Золотая награда","uz":"Oltin mukofot"},
     title: { en: "Gold Award: AI Smart Crosswalk (Team Leader)", ko: "SP!ED 2025 금상 · AI 스마트 횡단보도(팀장)" },
     org: { en: "SPIED 2025, Innovative Research & Education of Asia (China)", ko: "SP!ED 2025 · iRE-Asia(중국)" },
     date: {"en": "Aug 23, 2025", "ko": "2025.08.23", "ru": "Aug 23, 2025", "uz": "Aug 23, 2025"},
     note: {
       en: 'Served as Team Leader of the multinational team "One Asia", which won Gold Award at the 13th Summer Program for Innovative Engineering Design (SP!ED 2025).',
-      ko: "다국적 팀 \"One Asia\"의 팀장를 맡았으며, 팀은 제13회 혁신 공학 설계 여름 프로그램(SP!ED 2025)에서 금상를 수상하였습니다.",
+      ko: "다국적 팀 \"One Asia\"의 팀장을 맡았으며, 팀은 제13회 혁신 공학 설계 여름 프로그램(SP!ED 2025)에서 금상을 수상하였습니다.",
       ru: 'Был Team Leader многонациональной команды «One Asia», которая завоевала Gold Award на 13-й летней программе SP!ED 2025.',
       uz: '"One Asia" ko\'pmillatli jamoasining Team Leaderi bo\'ldim; jamoa 13-SP!ED 2025 dasturida Gold Award ni qo\'lga kiritdi.',
     },

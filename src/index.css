@@ -11,3 +11,308 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.section-eyebrow {
+  margin: 0 0 0.55rem;
+  color: #315a74;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+
+.focus-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1rem 0 1.3rem;
+}
+
+.focus-tags span {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #cbdde7;
+  border-radius: 100px;
+  background: #f0f7fa;
+  color: #234d64;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.competition-section {
+  margin-top: 3.5rem;
+  scroll-margin-top: 5rem;
+}
+
+.competition-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.competition-heading h2 {
+  margin-bottom: 0.65rem;
+}
+
+.competition-heading > div:first-child {
+  max-width: 630px;
+}
+
+.competition-counts {
+  display: flex;
+  flex-shrink: 0;
+  gap: 1.3rem;
+  text-align: center;
+}
+
+.competition-counts > span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  color: #526071;
+  font-size: 0.76rem;
+}
+
+.competition-counts strong {
+  color: #25394a;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.competition-counts__gold strong {
+  color: #805600;
+}
+
+.competition-counts__silver strong {
+  color: #536379;
+}
+
+.competition-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.competition-card {
+  --medal-accent: #99a9bc;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.35rem;
+  border: 1px solid #dce2e9;
+  border-top: 4px solid var(--medal-accent);
+  border-radius: 14px;
+  background: linear-gradient(150deg, #f5f7fa, #fff 55%);
+  box-shadow: 0 5px 18px rgb(27 48 67 / 5%);
+}
+
+.competition-card--gold {
+  --medal-accent: #cc9c33;
+  background: linear-gradient(150deg, #fff9e9, #fff 55%);
+  border-color: #e8d5a3;
+  border-top-color: var(--medal-accent);
+}
+
+.competition-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 1.15rem;
+}
+
+.competition-event {
+  color: #4b5d70;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+}
+
+.award-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  max-width: 100%;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #b9ccdd;
+  border-radius: 100px;
+  background: #edf4fa;
+  color: #284b6b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.award-badge svg {
+  flex-shrink: 0;
+}
+
+.award-badge--gold {
+  border-color: #d9b760;
+  background: #fff1c6;
+  color: #745000;
+}
+
+.award-badge--silver {
+  border-color: #bcc8d5;
+  background: #eaf0f6;
+  color: #3c5066;
+}
+
+.competition-location {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+  color: #536174;
+  font-size: 0.84rem;
+}
+
+.competition-location > span:first-child {
+  font-size: 1.2rem;
+}
+
+.competition-card h3 {
+  margin-bottom: 0.8rem;
+  color: #1b3043;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.competition-summary {
+  margin-bottom: 1.2rem;
+  color: #4d5d6d;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.competition-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem 1rem;
+  margin-top: auto;
+  margin-bottom: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e7ed;
+}
+
+.competition-facts > div {
+  min-width: 0;
+}
+
+.competition-facts__wide {
+  grid-column: 1 / -1;
+}
+
+.competition-facts dt {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.3rem;
+  color: #677586;
+  font-size: 0.73rem;
+  font-weight: 500;
+}
+
+.competition-facts dd {
+  margin: 0;
+  color: #293e50;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.competition-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1rem;
+}
+
+.competition-actions a,
+.competition-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0;
+  border: 0;
+  background: none;
+  color: #285b81;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.competition-actions :is(a, button):hover {
+  color: #142e42;
+}
+
+.competition-details {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #e2e7ed;
+  font-size: 0.8rem;
+}
+
+.competition-details summary {
+  color: #506378;
+  cursor: pointer;
+}
+
+.competition-details p {
+  margin: 0.8rem 0 0;
+  color: #536174;
+  line-height: 1.7;
+}
+
+.document-row[class*="document-row--"] {
+  margin-right: 0;
+  margin-left: 0;
+  padding: 1.2rem 0.5rem;
+  border: 1px solid #dce2e9;
+  border-left: 4px solid #99a9bc;
+  border-radius: 10px;
+  background: #fafbfc;
+}
+
+.document-row.document-row--gold {
+  border-left-color: #cc9c33;
+  background: #fffcf4;
+}
+
+.document-row.document-row--recognition,
+.document-row.document-row--excellence {
+  border-left-color: #487595;
+}
+
+@media (max-width: 1199px) {
+  .competition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .competition-card {
+    padding: 1.4rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .competition-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .competition-counts {
+    gap: 2rem;
+  }
+
+  .competition-card {
+    padding: 1.1rem;
+  }
+
+  .competition-section {
+    margin-top: 2.5rem;
+  }
+}

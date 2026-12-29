@@ -1,5 +1,8 @@
 import { useState } from 'react';
 import PortfolioImage from '../components/PortfolioImage';
+import AwardBadge from '../components/AwardBadge';
+import CompetitionHighlights from '../components/CompetitionHighlights';
+import FocusTags from '../components/FocusTags';
 import { Container, Row, Col, Modal } from 'react-bootstrap';
 import avatar from '../assets/optimized/avatar.webp';
 import cvEnglish from '../assets/CV_Abbos.pdf';
@@ -33,27 +36,37 @@ import certOasis from '../assets/optimized/certificate-oasis-6-2026.webp';
 const certFiles = [certSeoulGlobalCenter, certEKCVolunteer, certEKCPresentation, certEKCAttendance, certClaude, certAIFluency, cert3D, certAdvisor, certHackathon, certTopik, certTopikCamp, certKLP];
 // File refs in same order as honorsText
 const honorFiles = [awardCEDC, certOasis, awardCapstone, awardICCASSilver, null, awardSPEDGold, awardScholarship, awardAIProject2, awardAIProject];
-// File refs in same order as globalProgramsText (null where there's no poster/photo)
-const globalProgramFiles = [null, mobiCarePoster, null];
+const competitionAssets = {
+  'cedc-2026': { certificate: awardCEDC },
+  'iccas-2026': { certificate: awardICCASSilver, poster: mobiCarePoster },
+  'spied-2025': { certificate: awardSPEDGold },
+};
+const competitionPrograms = globalProgramsText.map((item) => ({ ...item, ...competitionAssets[item.id] }));
 
-const DocModal = ({ show, onHide, src, alt = 'Document' }) => (
-  <Modal show={show} onHide={onHide} centered size="lg">
-    <Modal.Body className="text-center p-2">
-      {src && (
-        <PortfolioImage
-          src={src}
-          alt={alt}
-          sizes="(max-width: 991px) 80vw, 720px"
-          loading="eager"
-          style={{ width: '80%', maxWidth: 900, height: 'auto', display: 'block', margin: '0 auto' }}
-        />
-      )}
-    </Modal.Body>
-  </Modal>
-);
+const DocModal = ({ show, onHide, src, alt = 'Document' }) => {
+  const { t } = useLanguage();
+  return (
+    <Modal show={show} onHide={onHide} centered size="lg" aria-labelledby="portfolio-document-title">
+      <Modal.Header closeButton closeLabel={t.labels.closeDocument}>
+        <Modal.Title id="portfolio-document-title" className="fs-6">{alt}</Modal.Title>
+      </Modal.Header>
+      <Modal.Body className="text-center p-2">
+        {src && (
+          <PortfolioImage
+            src={src}
+            alt={alt}
+            sizes="(max-width: 991px) 80vw, 720px"
+            loading="eager"
+            style={{ width: '80%', maxWidth: 900, height: 'auto', display: 'block', margin: '0 auto' }}
+          />
+        )}
+      </Modal.Body>
+    </Modal>
+  );
+};
 
-const DocRow = ({ text, file, lang, onOpen }) => (
-  <Row className="align-items-center mb-4">
+const DocRow = ({ text, file, lang, labels, onOpen }) => (
+  <Row className={`align-items-center mb-4 document-row${text.awardTier ? ` document-row--${text.awardTier}` : ''}`}>
     <Col md={2} xs={4} className="text-center">
       {file && (
         <button
@@ -77,6 +90,7 @@ const DocRow = ({ text, file, lang, onOpen }) => (
       )}
     </Col>
     <Col md={10} xs={8}>
+      {text.award && <div className="mb-2"><AwardBadge tier={text.awardTier}>{tr(text.award, lang)}</AwardBadge></div>}
       <h5 className="mb-1"><strong>{tr(text.title, lang)}</strong></h5>
       {(text.org || text.date) && (
         <p className="mb-1">
@@ -85,6 +99,8 @@ const DocRow = ({ text, file, lang, onOpen }) => (
           {tr(text.date, lang)}
         </p>
       )}
+      {text.location && <p className="mb-1 text-muted" style={{ fontSize: '0.85rem' }}>{tr(text.location, lang)}</p>}
+      {text.members && <p className="mb-2" style={{ fontSize: '0.85rem' }}><strong>{labels.team}:</strong> {text.members.join(' · ')}</p>}
       {text.note && (
         <p className="text-muted" style={{ fontSize: '0.9rem' }}
           dangerouslySetInnerHTML={{ __html: tr(text.note, lang) }}
@@ -92,32 +108,6 @@ const DocRow = ({ text, file, lang, onOpen }) => (
       )}
     </Col>
   </Row>
-);
-
-const GlobalProgramRow = ({ item, image, lang, labels, onOpen }) => (
-  <div className="mb-4">
-    <h5 className="mb-1"><strong>{tr(item.title, lang)}</strong></h5>
-    <p className="mb-1"><em>{tr(item.location, lang)}</em> · {tr(item.date, lang)}</p>
-    {item.role && (
-      <p className="mb-1 text-muted" style={{ fontSize: '0.9rem' }}><strong>{labels.role}:</strong> {tr(item.role, lang)}</p>
-    )}
-    {item.award && (
-      <p className="mb-1"><strong>{labels.award}:</strong> <span className="fw-bold text-success">{tr(item.award, lang)}</span></p>
-    )}
-    <p className="text-muted" style={{ fontSize: '0.9rem' }}>{tr(item.description, lang)}</p>
-    <p className="mb-0 d-flex justify-content-between align-items-center flex-wrap">
-      {item.link ? (
-        <a href={item.link} target="_blank" rel="noopener noreferrer" className="text-primary text-decoration-none">
-          {labels.viewProject}
-        </a>
-      ) : <span />}
-      {image && (
-        <a href="#!" onClick={(e) => { e.preventDefault(); onOpen(image, tr(item.title, lang)); }} className="text-primary text-decoration-none">
-          {labels.viewPoster}
-        </a>
-      )}
-    </p>
-  </div>
 );
 
 const Home = () => {
@@ -146,13 +136,19 @@ const Home = () => {
         </Col>
 
         <Col md={8}>
+          <p className="section-eyebrow">{t.focus.eyebrow}</p>
           <h1><strong>Abbos Aliboev</strong></h1>
           <p>{t.home.intro}</p>
+          <FocusTags />
           <div className="d-flex gap-2 flex-wrap">
             <a href={cvEnglish} download="Abbos_Aliboev_CV.pdf" target="_blank" rel="noreferrer" className="btn btn-outline-dark btn-sm">
               {t.home.downloadCV}
             </a>
           </div>
+        </Col>
+
+        <Col md={12}>
+          <CompetitionHighlights programs={competitionPrograms} onOpen={open} />
         </Col>
 
         {/* Education & Experience */}
@@ -191,14 +187,6 @@ const Home = () => {
           </Row>
         </Col>
 
-        {/* International Programs */}
-        <Col md={12}>
-          <h2 className="mt-5 mb-4">{t.home.globalPrograms}</h2>
-          {globalProgramsText.map((item, i) => (
-            <GlobalProgramRow key={`global-${i}`} item={item} image={globalProgramFiles[i]} lang={language} labels={t.labels} onOpen={open} />
-          ))}
-        </Col>
-
         {/* Activities */}
         <Col md={12}>
           <h2 className="mt-5 mb-4">{t.home.activities}</h2>
@@ -218,7 +206,7 @@ const Home = () => {
         <Col md={12}>
           <h2 className="mt-5">{t.home.honors}</h2>
           {honorsText.map((item, i) => (
-            <DocRow key={`honor-${i}`} text={item} file={honorFiles[i]} lang={language} onOpen={open} />
+            <DocRow key={`honor-${i}`} text={item} file={honorFiles[i]} lang={language} labels={t.competitions} onOpen={open} />
           ))}
         </Col>
       </Row>
@@ -227,7 +215,7 @@ const Home = () => {
       <Col md={12}>
         <h2 className="mt-5">{t.home.certificates}</h2>
         {certificatesText.map((item, i) => (
-          <DocRow key={`cert-${i}`} text={item} file={certFiles[i]} lang={language} onOpen={open} />
+          <DocRow key={`cert-${i}`} text={item} file={certFiles[i]} lang={language} labels={t.competitions} onOpen={open} />
         ))}
       </Col>
 

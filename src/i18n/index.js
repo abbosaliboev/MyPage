@@ -3,7 +3,7 @@ export const translations = {
     nav: { home: 'Home', about: 'About', projects: 'Projects', blog: 'Blog' },
     footer: '© 2026 Abbos Aliboev. All rights reserved.',
     home: {
-      intro: "I'm an AI engineer at Top Core System in South Korea, where I joined the AI & Simulation Team in December 2026. My work focuses on computer vision, internal AI platforms, robot vision, and vision-language-action (VLA) models. I'm also starting to work with robotic arms. Originally from Uzbekistan, I'm completing my degree in artificial intelligence at Chungbuk National University, with graduation expected in February 2027.",
+      intro: "I'm an AI engineer at Top Core System in South Korea, focusing on robotics, vision-language-action (VLA) models, and robot vision. Since joining the AI & Simulation Team in December 2026, I've been working on an internal AI platform and computer vision, and our team is beginning to work with robotic arms. Originally from Uzbekistan, I'm completing my degree in artificial intelligence at Chungbuk National University, with graduation expected in February 2027.",
       education: 'Education',
       experience: 'Experience',
       globalPrograms: 'International Programs & Competitions',
@@ -13,6 +13,7 @@ export const translations = {
       downloadCV: 'Download CV',
     },
     labels: {
+      closeDocument: "Close document",
       selectLanguage: "Choose language",
       navigation: "Toggle navigation",
       lastUpdated: "Last updated",
@@ -34,10 +35,12 @@ export const translations = {
       personal: 'Personal Projects',
     },
     blog: { gallery: "Gallery" },
+    competitions: {"eyebrow": "International recognition", "intro": "Award-winning projects presented with international teams in South Korea, France, and China.", "results": "Competition results", "events": "Competitions", "gold": "Gold", "silver": "Silver", "goldAward": "Gold Award", "silverAward": "Silver Award", "teamName": "Team", "team": "Team members", "presentation": "Presentation", "viewAward": "View award", "details": "Competition details"},
+    focus: {"title": "Current focus", "eyebrow": "AI Engineer · Robotics & VLA", "robotics": "Robotics", "vla": "VLA · Vision-Language-Action", "robotVision": "Robot vision", "computerVision": "Computer vision"},
     about: {
       title: 'About Me',
       p1: "I'm <strong>Abbos Aliboev</strong>, an <strong>AI engineer at Top Core System</strong> in Cheongju, South Korea. I joined the <strong>AI &amp; Simulation Team</strong> in <strong>December 2026</strong> in a full-time, on-site role. I'm also completing my degree in <strong>artificial intelligence at Chungbuk National University</strong>, with graduation expected in <strong>February 2027</strong>.",
-      p2: "My work focuses on <strong>computer vision</strong>, building an <strong>internal AI platform</strong>, <strong>robot vision</strong>, and <strong>vision-language-action (VLA) models</strong>. Our team is also beginning to work with <strong>robotic arms</strong>. My other interests include deep learning, machine learning, smart manufacturing, and frontend development.",
+      p2: "My current focus is <strong>robotics</strong>, <strong>vision-language-action (VLA) models</strong>, and <strong>robot vision</strong>. At Top Core System, I work on <strong>computer vision</strong> and an <strong>internal AI platform</strong>; our team is also beginning to work with <strong>robotic arms</strong>. My background includes deep learning, machine learning, smart manufacturing, and frontend development.",
       p3: "I began my studies at Chungbuk National University in <strong>2023</strong> and was selected for a scholarship internship at the <strong>Data Analytics Lab (DaLab)</strong> in <strong>2024</strong>. I have specialized in <strong>artificial intelligence</strong> since <strong>2025</strong>. My completed projects include <strong>fall-detection research</strong> and <strong>AI-based safety monitoring systems</strong>.",
     },
   },
@@ -45,7 +48,7 @@ export const translations = {
     nav: { home: '홈', about: '소개', projects: '프로젝트', blog: '블로그' },
     footer: '© 2026 Abbos Aliboev. 모든 권리는 저작권자에게 있습니다.',
     home: {
-      intro: "우즈베키스탄 출신의 AI 엔지니어 아보스(Abbos Aliboev)입니다. 2026년 12월부터 청주에 있는 탑코어시스템의 AI·시뮬레이션팀에서 정규직으로 근무하고 있습니다. 컴퓨터 비전, 사내 AI 플랫폼, 로봇 비전, 시각·언어·행동(VLA) 모델을 중심으로 업무를 수행하며, 로봇 팔을 활용한 작업도 시작하고 있습니다. 충북대학교 소프트웨어학부 인공지능전공에 재학 중이며, 2027년 2월 졸업 예정입니다.",
+      intro: "우즈베키스탄 출신의 AI 엔지니어 아보스(Abbos Aliboev)입니다. 현재 로보틱스, 시각·언어·행동(VLA) 모델, 로봇 비전에 중점을 두고 있습니다. 2026년 12월부터 탑코어시스템 AI·시뮬레이션팀에서 사내 AI 플랫폼과 컴퓨터 비전 관련 업무를 수행하고 있으며, 팀에서 로봇 팔을 활용한 작업도 시작하고 있습니다. 충북대학교 소프트웨어학부 인공지능전공에 재학 중이며 2027년 2월 졸업 예정입니다.",
       education: '학력',
       experience: '경력',
       globalPrograms: "국제 프로그램 및 대회",
@@ -55,6 +58,7 @@ export const translations = {
       downloadCV: "이력서 다운로드",
     },
     labels: {
+      closeDocument: "문서 닫기",
       selectLanguage: "언어 선택",
       navigation: "메뉴 열기 및 닫기",
       lastUpdated: "최종 업데이트",
@@ -76,10 +80,12 @@ export const translations = {
       personal: "개인 프로젝트",
     },
     blog: { gallery: "갤러리" },
+    competitions: {"eyebrow": "국제대회 수상 성과", "intro": "한국, 프랑스, 중국에서 국제 팀과 함께 수행한 프로젝트와 수상 성과를 소개합니다.", "results": "대회 수상 현황", "events": "국제대회", "gold": "금상", "silver": "은상", "goldAward": "금상", "silverAward": "은상", "teamName": "참가팀", "team": "팀원", "presentation": "발표", "viewAward": "상장 보기", "details": "대회 및 프로젝트 상세"},
+    focus: {"title": "현재 관심 및 업무 분야", "eyebrow": "AI 엔지니어 · 로보틱스 & VLA", "robotics": "로보틱스", "vla": "시각·언어·행동(VLA)", "robotVision": "로봇 비전", "computerVision": "컴퓨터 비전"},
     about: {
       title: "소개",
       p1: "안녕하세요. <strong>탑코어시스템의 AI 엔지니어 아보스(Abbos Aliboev)</strong>입니다. <strong>2026년 12월</strong>부터 청주에 있는 <strong>AI·시뮬레이션팀</strong>에서 정규직으로 근무하고 있습니다. 현재 <strong>충북대학교 소프트웨어학부 인공지능전공</strong>에 재학 중이며, <strong>2027년 2월 졸업 예정</strong>입니다.",
-      p2: "주요 업무는 <strong>컴퓨터 비전</strong>, <strong>사내 AI 플랫폼 구축</strong>, <strong>로봇 비전</strong>, <strong>시각·언어·행동(VLA) 모델</strong> 연구·개발입니다. 팀에서 <strong>로봇 팔</strong>을 활용한 작업도 시작하고 있습니다. 딥러닝, 머신러닝, 스마트 제조, 프론트엔드 개발에도 관심을 두고 있습니다.",
+      p2: "현재 <strong>로보틱스</strong>, <strong>시각·언어·행동(VLA) 모델</strong>, <strong>로봇 비전</strong>에 중점을 두고 있습니다. 탑코어시스템에서 <strong>컴퓨터 비전</strong>과 <strong>사내 AI 플랫폼 구축</strong>을 담당하고 있으며, 팀에서 <strong>로봇 팔</strong>을 활용한 작업도 시작하고 있습니다. 딥러닝, 머신러닝, 스마트 제조, 프론트엔드 개발 경험을 바탕으로 연구·개발에 참여하고 있습니다.",
       p3: "<strong>2023년 충북대학교에 입학</strong>했으며, <strong>2024년 데이터분석연구실(DaLab)의 학부생 장학 인턴으로 선발</strong>되었습니다. <strong>2025년부터 인공지능을 전공</strong>하고 있습니다. 지금까지 <strong>낙상 감지 연구</strong>와 <strong>AI 기반 안전 모니터링 시스템</strong> 등의 프로젝트를 완료했습니다.",
     },
   },
@@ -87,7 +93,7 @@ export const translations = {
     nav: { home: 'Главная', about: 'Обо мне', projects: 'Проекты', blog: 'Блог' },
     footer: '© 2026 Abbos Aliboev. Все права защищены.',
     home: {
-      intro: "Я AI Engineer в Top Core System в Южной Корее, работаю на полной ставке с декабря 2026 года. Основные направления: Computer Vision, внутренняя AI-платформа, роботизированное зрение, модели Vision-Language-Action (VLA) и роботизированные манипуляторы. Я родом из Узбекистана, изучаю Artificial Intelligence в Чхунбукском национальном университете и планирую окончить его в феврале 2027 года.",
+      intro: "Я AI Engineer в Top Core System в Южной Корее. Сейчас сосредоточен на робототехнике, моделях Vision-Language-Action (VLA) и роботизированном зрении. С декабря 2026 года работаю в команде AI и симуляции над внутренней AI-платформой и компьютерным зрением; мы также начинаем работу с роботизированными манипуляторами. Я родом из Узбекистана, изучаю искусственный интеллект в Чхунбукском национальном университете и планирую окончить его в феврале 2027 года.",
       education: 'Образование',
       experience: 'Опыт работы',
       globalPrograms: 'Международные программы и конкурсы',
@@ -97,6 +103,7 @@ export const translations = {
       downloadCV: 'Скачать резюме',
     },
     labels: {
+      closeDocument: "Закрыть документ",
       selectLanguage: "Выбрать язык",
       navigation: "Открыть или закрыть меню",
       lastUpdated: "Обновлено",
@@ -118,10 +125,12 @@ export const translations = {
       personal: 'Личные проекты',
     },
     blog: { gallery: "Галерея" },
+    competitions: {"eyebrow": "Международные достижения", "intro": "Проекты и награды международных команд на конкурсах в Южной Корее, Франции и Китае.", "results": "Результаты конкурсов", "events": "Конкурса", "gold": "Золото", "silver": "Серебро", "goldAward": "Золотая награда", "silverAward": "Серебряная награда", "teamName": "Команда", "team": "Команда", "presentation": "Презентация", "viewAward": "Посмотреть награду", "details": "Подробнее о конкурсе"},
+    focus: {"title": "Текущие направления", "eyebrow": "AI Engineer · Робототехника и VLA", "robotics": "Робототехника", "vla": "VLA · Vision-Language-Action", "robotVision": "Роботизированное зрение", "computerVision": "Компьютерное зрение"},
     about: {
       title: 'Обо мне',
       p1: "Я <strong>Аббос Алибоев</strong>, <strong>AI Engineer в Top Core System</strong> в Чхонджу, Южная Корея. С <strong>декабря 2026 года</strong> работаю на полной ставке в офисе в <strong>команде AI и симуляции</strong>. Также завершаю обучение по специальности <strong>Artificial Intelligence</strong> в <strong>Чхунбукском национальном университете</strong>; ожидаемый выпуск — <strong>февраль 2027 года</strong>.",
-      p2: "Сейчас занимаюсь <strong>Computer Vision</strong>, созданием <strong>внутренней AI-платформы</strong>, <strong>роботизированным зрением</strong> и <strong>моделями Vision-Language-Action (VLA)</strong>. Мы также начинаем работу с <strong>роботизированными манипуляторами</strong>. Среди других интересов: Deep Learning, Machine Learning, Smart Manufacturing и Frontend Development.",
+      p2: "Сейчас сосредоточен на <strong>робототехнике</strong>, <strong>моделях Vision-Language-Action (VLA)</strong> и <strong>роботизированном зрении</strong>. В Top Core System работаю над <strong>компьютерным зрением</strong> и <strong>внутренней AI-платформой</strong>. Наша команда также начинает работу с <strong>роботизированными манипуляторами</strong>. Мой опыт включает глубокое и машинное обучение, умное производство и frontend-разработку.",
       p3: "Поступил в университет в <strong>2023 году</strong>, присоединился к <strong>Data Analytics Lab (DaLab)</strong> как студент-стажёр в <strong>2024 году</strong> и официально выбрал специализацию <strong>Artificial Intelligence</strong> в <strong>2025 году</strong>. Завершённые работы включают исследование <strong>Fall Detection</strong> и AI-системы мониторинга безопасности.",
     },
   },
@@ -129,7 +138,7 @@ export const translations = {
     nav: { home: 'Bosh sahifa', about: 'Men haqimda', projects: 'Loyihalar', blog: 'Blog' },
     footer: "© 2026 Abbos Aliboev. Barcha huquqlar himoyalangan.",
     home: {
-      intro: "Men O‘zbekistondanman. 2026-yil dekabrdan Janubiy Koreyadagi Top Core System kompaniyasida to‘liq stavkada AI Engineer bo‘lib ishlayapman. Asosiy yo‘nalishlarim: Computer Vision, ichki AI platforma, robot vision, Vision-Language-Action (VLA) modellari va robot qo‘llari. Chungbuk Milliy Universitetida Artificial Intelligence yo‘nalishida o‘qiyman va 2027-yil fevralda bitirishni rejalashtirganman.",
+      intro: "Men O‘zbekistondanman va Janubiy Koreyadagi Top Core System kompaniyasida AI Engineer bo‘lib ishlayman. Hozir robototexnika, Vision-Language-Action (VLA) modellari va robot vision yo‘nalishlariga e’tibor qaratyapman. 2026-yil dekabrdan AI va simulyatsiya jamoasida ichki AI platforma hamda Computer Vision ustida ishlayapman; robot qo‘llari bilan ishlashni ham boshlayapmiz. Chungbuk Milliy Universitetida Artificial Intelligence yo‘nalishida o‘qiyman va 2027-yil fevralda bitirishni rejalashtirganman.",
       education: "Ta'lim",
       experience: 'Tajriba',
       globalPrograms: 'Xalqaro dasturlar va musobaqalar',
@@ -139,6 +148,7 @@ export const translations = {
       downloadCV: "CV yuklab olish",
     },
     labels: {
+      closeDocument: "Hujjatni yopish",
       selectLanguage: "Tilni tanlash",
       navigation: "Menyuni ochish yoki yopish",
       lastUpdated: "Oxirgi yangilanish",
@@ -160,10 +170,12 @@ export const translations = {
       personal: 'Shaxsiy loyihalar',
     },
     blog: { gallery: "Galereya" },
+    competitions: {"eyebrow": "Xalqaro yutuqlar", "intro": "Janubiy Koreya, Fransiya va Xitoyda xalqaro jamoalar bilan yaratilgan loyihalar va qo‘lga kiritilgan mukofotlar.", "results": "Musobaqa natijalari", "events": "Musobaqa", "gold": "Oltin", "silver": "Kumush", "goldAward": "Oltin mukofot", "silverAward": "Kumush mukofot", "teamName": "Jamoa", "team": "Jamoa a’zolari", "presentation": "Taqdimot", "viewAward": "Mukofot hujjati", "details": "Musobaqa haqida batafsil"},
+    focus: {"title": "Hozirgi yo‘nalishlarim", "eyebrow": "AI Engineer · Robotics va VLA", "robotics": "Robototexnika", "vla": "VLA · Vision-Language-Action", "robotVision": "Robot vision", "computerVision": "Computer Vision"},
     about: {
       title: 'Men haqimda',
       p1: "Men <strong>Abbos Aliboev</strong>, Janubiy Koreyaning Cheongju shahridagi <strong>Top Core System kompaniyasida AI Engineer</strong> bo‘lib ishlayman. <strong>2026-yil dekabr</strong> oyidan <strong>AI va simulyatsiya jamoasi</strong>da to‘liq stavkada, ofisda ishlashni boshladim. Shuningdek, <strong>Chungbuk Milliy Universiteti</strong>da <strong>Artificial Intelligence</strong> yo‘nalishida o‘qishni yakunlayapman. <strong>2027-yil fevralda bitirishim kutilmoqda</strong>.",
-      p2: "Hozirgi ishlarim <strong>Computer Vision</strong>, <strong>ichki AI platformani yaratish</strong>, <strong>robot vision</strong> va <strong>Vision-Language-Action (VLA) modellari</strong>ga qaratilgan. <strong>Robot qo‘llari</strong> bilan ishlashni ham boshlayapmiz. Deep Learning, Machine Learning, Smart Manufacturing va Frontend Development ham qiziqishlarim qatoriga kiradi.",
+      p2: "Hozirgi asosiy yo‘nalishlarim — <strong>robototexnika</strong>, <strong>Vision-Language-Action (VLA) modellari</strong> va <strong>robot vision</strong>. Top Core System’da <strong>Computer Vision</strong> hamda <strong>ichki AI platforma</strong> ustida ishlayapman. Jamoamiz bilan <strong>robot qo‘llari</strong>ni qo‘llashni ham boshlayapmiz. Deep Learning, Machine Learning, Smart Manufacturing va frontend dasturlash bo‘yicha tajribamni ham shu ishlarda qo‘llayman.",
       p3: "<strong>2023-yilda</strong> universitetga o‘qishga kirdim, <strong>2024-yilda Data Analytics Lab (DaLab)</strong>da talaba-stajiyor sifatida ish boshladim va <strong>2025-yildan Artificial Intelligence</strong> ixtisosligida o‘qiyman. Yakunlangan ishlarim orasida <strong>Fall Detection</strong> tadqiqoti va AI xavfsizlik monitoring tizimlari bor.",
     },
   },
