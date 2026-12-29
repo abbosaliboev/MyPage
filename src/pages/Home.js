@@ -130,8 +130,7 @@ const Home = () => {
             alt="Abbos Aliboev"
             style={{ maxWidth: 200, width: '100%', height: 'auto' }}
           />
-          <p className="mt-3 mb-0"><a href="mailto:t-autosim@topcore.co.kr">t-autosim@topcore.co.kr</a></p>
-          <p className="mb-0">ali@chungbuk.ac.kr</p>
+          <p className="mt-3 mb-0">ali@chungbuk.ac.kr</p>
           <p className="mb-0">abbosaliboyev7@gmail.com</p>
         </Col>
 
